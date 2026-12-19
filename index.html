@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#2b221c">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Miguel Herranz">
-<meta property="og:title" content="Hemeroteca digital · Miguel Herranz">
+<meta property="og:title" content="Columnas de la nación · Miguel Herranz">
 <meta property="og:description" content="Prensa española del largo siglo XIX, organizada por temas y con búsqueda en el texto completo.">
 <meta property="og:url" content="https://miguelherranz.me/hemeroteca/">
 <meta property="og:image" content="https://miguelherranz.me/img/og/inicio.jpg">
@@ -102,12 +102,23 @@
     <a class="brand" href="../">Miguel Herranz</a>
     <nav aria-label="Principal">
       <a href="../#sobre-mi"><span lang="es">Sobre mí</span><span lang="en">About</span></a>
-      <a href="../#investigacion"><span lang="es">Investigación</span><span lang="en">Research</span></a>
-      <a href="../#en-curso"><span lang="es">En curso</span><span lang="en">Current work</span></a>
-      <a href="../#publicaciones"><span lang="es">Publicaciones</span><span lang="en">Publications</span></a>
+      <div class="dd dd-act">
+        <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-inv"><span lang="es">Investigación</span><span lang="en">Research</span><span class="dd-ar" aria-hidden="true">▾</span></button>
+        <div class="dd-menu" id="dd-inv">
+          <a href="../#investigacion"><span lang="es">Líneas de investigación</span><span lang="en">Research areas</span></a>
+          <a href="../#en-curso"><span lang="es">En curso</span><span lang="en">Current work</span></a>
+          <a href="../#publicaciones"><span lang="es">Publicaciones</span><span lang="en">Publications</span></a>
+          <a href="./" aria-current="page"><span lang="es"><i>Columnas de la nación</i></span><span lang="en"><i>Columns of the Nation</i></span></a>
+        </div>
+      </div>
       <a href="../#docencia"><span lang="es">Docencia</span><span lang="en">Teaching</span></a>
-      <a href="../blog/">Blog</a>
-      <a href="./" aria-current="page"><span lang="es">Hemeroteca</span><span lang="en">Newspaper archive</span></a>
+      <div class="dd dd-r">
+        <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-esc"><span lang="es">Escritos</span><span lang="en">Writing</span><span class="dd-ar" aria-hidden="true">▾</span></button>
+        <div class="dd-menu" id="dd-esc">
+          <a href="../blog/">Blog</a>
+          <a href="../#otros-papeles"><span lang="es">Otros papeles</span><span lang="en">Elsewhere</span></a>
+        </div>
+      </div>
       <a href="../#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
     </nav>
     <div class="langs" role="group" aria-label="Idioma / Language">
