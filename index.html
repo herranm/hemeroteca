@@ -234,8 +234,8 @@
     // Casos en preparación: se anuncian sin documentos hasta que estén listos.
     {n: 'IV', es: 'El tribunal', en: 'The court', temas: [], prox: [
       ['El proceso de <em>La prostituta</em> (1884-1885)', 'The trial of <em>La prostituta</em> (1884-1885)',
-       'El 16 de octubre de 1884, el gobernador civil de Madrid, Raimundo Fernández Villaverde, denunció <em>La prostituta</em>, de Eduardo López Bago, por contraria a la moral y a la decencia pública. Tras un sobreseimiento inicial, un juzgado lo condenó a una multa y al secuestro de los ejemplares, pero el Tribunal Supremo lo absolvió el 19 de junio de 1885: «no todo lo que no deba ser generalmente leído es penable». La prensa siguió el proceso como una batalla entre el naturalismo y sus detractores.',
-       'On October 16, 1884, Madrid’s civil governor, Raimundo Fernández Villaverde, denounced Eduardo López Bago’s <em>La prostituta</em> as contrary to morality and public decency. After an initial dismissal, a lower court fined the author and ordered the copies seized, but the Supreme Court acquitted him on June 19, 1885: “not everything that should not generally be read is punishable.” The press followed the case as a battle between naturalism and its detractors.']]}
+       'Denunciada en 1884 por contraria a la moral, la novela de Eduardo López Bago acabó en el Tribunal Supremo, que absolvió a su autor en 1885: «no todo lo que no deba ser generalmente leído es penable».',
+       'Denounced in 1884 as contrary to morality, Eduardo López Bago’s novel ended up before the Supreme Court, which acquitted its author in 1885: “not everything that should not generally be read is punishable.”']]}
   ];
   const LEMA = {I: ['Un fuego imaginado para salvar el Prado.', 'An imagined fire to save the Prado.'],
                 II: ['El estreno con el que Galdós quiso sacar a España del convento.', 'The premiere with which Galdós sought to take Spain out of the convent.'],
@@ -265,6 +265,11 @@
     'El centenario de Larra': {
       es: '<h2>El centenario de Larra (1909)</h2><p>El 24 de marzo de 1909, primer centenario de su nacimiento, el Ayuntamiento de Madrid descubrió una lápida en la casa de la calle de Santa Clara donde Larra había vivido y muerto. Asistieron, entre otros, Benavente, Galdós y Cavia, y los homenajes y columnas de aquellos días marcaron el comienzo de su resurrección como mito literario.</p><p>La selección incluye la prensa y las revistas del centenario y un eco posterior en <em>Hora de España</em> (1937).</p>',
       en: '<h2>Larra’s centenary (1909)</h2><p>On March 24, 1909, the first centenary of his birth, Madrid City Council unveiled a plaque on the house on Calle de Santa Clara where Larra had lived and died. Benavente, Galdós and Cavia were among those present, and the tributes and columns of those days marked the beginning of his resurrection as a literary myth.</p><p>The selection includes the newspapers and magazines of the centenary and a later echo in <em>Hora de España</em> (1937).</p>'
+    },
+    // Lista para cuando el tema tenga documentos: la carpeta deberá llamarse así.
+    'El proceso de La prostituta': {
+      es: '<h2>El proceso de <em>La prostituta</em> (1884-1885)</h2><p>El 16 de octubre de 1884, el gobernador civil de Madrid, Raimundo Fernández Villaverde, denunció <em>La prostituta</em>, de Eduardo López Bago, por contraria a la moral y a la decencia pública. Tras un sobreseimiento inicial, un juzgado lo condenó a una multa y al secuestro de los ejemplares, pero el Tribunal Supremo lo absolvió el 19 de junio de 1885: «no todo lo que no deba ser generalmente leído es penable». La prensa siguió el proceso como una batalla entre el naturalismo y sus detractores.</p>',
+      en: '<h2>The trial of <em>La prostituta</em> (1884-1885)</h2><p>On October 16, 1884, Madrid’s civil governor, Raimundo Fernández Villaverde, denounced Eduardo López Bago’s <em>La prostituta</em> as contrary to morality and public decency. After an initial dismissal, a lower court fined the author and ordered the copies seized, but the Supreme Court acquitted him on June 19, 1885: “not everything that should not generally be read is punishable.” The press followed the case as a battle between naturalism and its detractors.</p>'
     }
   };
   const ORDEN = CASOS.flatMap(c => c.temas.map(t => t[0]));
