@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hemeroteca digital · Miguel Herranz</title>
+<title>Columnas de la nación · Hemeroteca digital · Miguel Herranz</title>
 <meta name="description" content="Proyecto de humanidades digitales: archivo de prensa española del largo siglo XIX procedente de la Hemeroteca Digital de la Biblioteca Nacional de España, organizado por temas y con búsqueda en el texto completo.">
 <link rel="canonical" href="https://miguelherranz.me/hemeroteca/">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -44,6 +44,19 @@
 .hm-fuente .hm-dl a:hover{background:var(--verm);color:#fff}
 .hm-cite{color:var(--ink)!important;border-left:2px solid var(--gold);padding-left:12px}
 @media(max-width:600px){.hm-cov button{grid-template-columns:110px 1fr}}
+.hm-casos h2{font-size:clamp(28px,3.4vw,38px);margin:0 0 .3em}
+.hm-casos-n{color:var(--mute);font-style:italic;max-width:70ch;margin:0 0 1.4em}
+.hm-case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.hm-case{border:1px solid var(--line);border-top:3px solid var(--gold);padding:18px 20px 16px;background:#fff6}
+.hm-case .num{font:italic 22px var(--head);color:var(--verm)}
+.hm-case h3{font-size:24px;margin:0 0 4px}
+.hm-case .lema{font-style:italic;color:var(--mute);margin:0 0 10px;font-size:15px}
+.hm-case ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.hm-case button{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;padding:6px 8px;border-radius:4px;font-size:15px;color:var(--ultra);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.hm-case button small{color:var(--mute);font-size:12px;text-decoration:none;margin-left:4px}
+.hm-case button:hover,.hm-case button[aria-pressed=true]{background:#4a645214}
+.hm-case button[aria-pressed=true]{font-weight:600;text-decoration:none}
+.hm-case button:focus-visible{outline:2px solid var(--gold)}
 .hm-tema{background:var(--pale)}
 .hm-tema .wrap{max-width:860px}
 .hm-tema h2{font-size:clamp(28px,3.4vw,38px);margin:0 0 .3em}
@@ -108,9 +121,9 @@
 <section class="band ahead">
   <div class="wrap hm-intro">
     <div class="orn" aria-hidden="true" style="color:var(--gold)">❦ ❦ ❦</div>
-    <h1><span lang="es">Hemeroteca digital</span><span lang="en">Digital newspaper archive</span></h1>
-    <p class="hm-kicker"><span lang="es">Un proyecto de humanidades digitales sobre la prensa española del largo siglo XIX</span><span lang="en">A digital humanities project on the Spanish press of the long nineteenth century</span></p>
-    <p><span lang="es">Mi investigación empieza casi siempre en el archivo. Esta hemeroteca reúne los periódicos que he ido recopilando en la Hemeroteca Digital de la Biblioteca Nacional de España, descritos uno a uno, ordenados por temas y convertidos en un corpus que se puede buscar, leer a distancia y descargar.</span><span lang="en">My research almost always starts in the archive. This collection gathers the newspapers I have compiled from the Digital Newspaper Library of the Biblioteca Nacional de España, described one by one, organized by topic and turned into a corpus that can be searched, read at a distance and downloaded. Documents are in Spanish.</span></p>
+    <h1><span lang="es">Columnas de la nación</span><span lang="en">Columns of the Nation</span></h1>
+    <p class="hm-kicker"><span lang="es">Hemeroteca digital · Prensa y monumento en la España del largo siglo XIX</span><span lang="en">A digital newspaper archive · Press and monument in Spain’s long nineteenth century</span></p>
+    <p><span lang="es">Entre 1837 y 1909, la prensa española sostuvo, columna a columna, el imaginario arquitectónico de la nación. Este proyecto de humanidades digitales reúne los periódicos que he recopilado en la Hemeroteca Digital de la Biblioteca Nacional de España en torno a tres edificios convertidos en noticia —el museo, el convento y la tumba— y los convierte en un corpus que se puede buscar, leer a distancia y descargar.</span><span lang="en">Between 1837 and 1909, the Spanish press held up, column by column, the architectural imaginary of the nation. This digital humanities project gathers the newspapers I have compiled from the Digital Newspaper Library of the Biblioteca Nacional de España around three buildings that became news —the museum, the convent and the tomb— and turns them into a corpus that can be searched, read at a distance and downloaded. Documents are in Spanish.</span></p>
     <p class="stats" id="stats"></p>
   </div>
 </section>
@@ -135,6 +148,14 @@
   </div>
 </section>
 
+<section class="band hm-casos" aria-labelledby="casos-h">
+  <div class="wrap">
+    <h2 id="casos-h"><span lang="es">Tres casos</span><span lang="en">Three cases</span></h2>
+    <p class="hm-casos-n"><span lang="es">La prensa como narrador poco fiable, altavoz y sordina: tres momentos en que un monumento puso a prueba el relato de la nación y su relación con la modernidad.</span><span lang="en">The press as unreliable narrator, loudspeaker and mute: three moments in which a monument tested the story of the nation and its relationship with modernity.</span></p>
+    <div class="hm-case-grid" id="casos"></div>
+  </div>
+</section>
+
 <section class="band hm-tema" id="tema-wrap">
   <div class="wrap">
     <div id="tema"></div>
@@ -147,7 +168,7 @@
 <div class="hm-ctrl" role="search">
   <div class="wrap">
     <label><span><span lang="es">Buscar en el texto</span><span lang="en">Search the full text</span></span>
-      <input type="search" id="q" placeholder="jesuitas, Electra, Pérez Galdós…" autocomplete="off"></label>
+      <input type="search" id="q" placeholder="Fígaro, museo, jesuitas…" autocomplete="off"></label>
     <label><span><span lang="es">Tema</span><span lang="en">Topic</span></span><select id="f-tema"></select></label>
     <label><span><span lang="es">Periódico</span><span lang="en">Newspaper</span></span><select id="f-cab"></select></label>
     <label><span><span lang="es">Ciudad</span><span lang="en">City</span></span><select id="f-ciu"></select></label>
@@ -168,7 +189,7 @@
     <h2><span lang="es">Datos abiertos y cita</span><span lang="en">Open data and citation</span></h2>
     <p class="hm-dl"><a href="datos/coleccion.csv" download>CSV</a><a href="datos/coleccion.json" download>JSON</a><a href="https://github.com/herranm/hemeroteca" target="_blank" rel="noopener"><span lang="es">Código en GitHub</span><span lang="en">Code on GitHub</span></a></p>
     <p><span lang="es">Los metadatos de la colección (un registro por periódico y fecha) se pueden descargar en CSV y JSON, y el texto de cada documento desde su ficha. El código que construye la colección a partir de los PDF está en GitHub. Metadatos y código se publican con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>.</span><span lang="en">The collection’s metadata (one record per newspaper and date) can be downloaded as CSV and JSON, and the text of each document from its record. The code that builds the collection from the PDFs is on GitHub. Metadata and code are released under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> license.</span></p>
-    <p class="hm-cite"><span lang="es">Cómo citar:</span><span lang="en">How to cite:</span> Herranz, Miguel. <em>Hemeroteca digital: prensa española del largo siglo XIX</em>. 2026. https://miguelherranz.me/hemeroteca/</p>
+    <p class="hm-cite"><span lang="es">Cómo citar:</span><span lang="en">How to cite:</span> Herranz, Miguel. <em>Columnas de la nación: hemeroteca digital de la prensa española del largo siglo XIX</em>. 2026. https://miguelherranz.me/hemeroteca/</p>
     <p><span lang="es">Los documentos proceden de la <a href="https://hemerotecadigital.bne.es" target="_blank" rel="noopener">Hemeroteca Digital</a> de la Biblioteca Nacional de España y son de dominio público; si los reutilizas, cita también la fuente. El texto es el OCR de la propia BNE y contiene errores, así que una búsqueda puede no encontrar una palabra mal reconocida.</span><span lang="en">The documents come from the <a href="https://hemerotecadigital.bne.es" target="_blank" rel="noopener">Hemeroteca Digital</a> of the Biblioteca Nacional de España and are in the public domain; if you reuse them, please cite that source too. The text is the BNE’s own OCR and contains errors, so a search may miss a misread word.</span></p>
   </div>
 </section>
@@ -185,30 +206,72 @@
 <script>
 (async () => {
   // Presentación de cada tema. Para añadir uno, crea una entrada con su nombre exacto (el de la carpeta).
+  // Los tres casos y sus temas (el nombre exacto de cada carpeta), en el orden en que se presentan.
+  const CASOS = [
+    {n: 'I', es: 'El museo', en: 'The museum', temas: [['Incendio en el Museo de Pinturas', 'El incendio del Museo de Pinturas (1891)', 'The Museum fire (1891)']]},
+    {n: 'II', es: 'El convento', en: 'The convent', temas: [['Electra', '<em>Electra</em> (1901)', '<em>Electra</em> (1901)']]},
+    {n: 'III', es: 'La tumba', en: 'The tomb', temas: [
+      ['El suicidio de Larra', 'El suicidio de Larra (1837)', 'Larra’s suicide (1837)'],
+      ['El traslado del cadáver de Larra', 'Los traslados (1843 y 1902)', 'The reburials (1843 and 1902)'],
+      ['El panteón de 1869', 'El panteón de 1869', 'The 1869 pantheon'],
+      ['El centenario de Larra', 'El centenario (1909)', 'The centenary (1909)']]}
+  ];
+  const LEMA = {I: ['Un fuego imaginado para salvar el Prado.', 'An imagined fire to save the Prado.'],
+                II: ['El estreno con el que Galdós quiso sacar a España del convento.', 'The premiere with which Galdós sought to take Spain out of the convent.'],
+                III: ['Larra: dos tumbas, un panteón y una lápida.', 'Larra: two tombs, a pantheon and a plaque.']};
   const TEMAS = {
+    'Incendio en el Museo de Pinturas': {
+      es: '<h2>El incendio del Museo de Pinturas (1891)</h2><p>La noche del 25 de noviembre de 1891, Mariano de Cavia publicó en la segunda página de <em>El Liberal</em> la crónica de un incendio que estaba devorando el Museo del Prado. Era falso: un fuego imaginado para denunciar el abandono del edificio —viviendas de empleados, braseros, cocinas y techumbres de madera seca— y espolear a Aureliano Linares Rivas, recién nombrado ministro de Fomento.</p><p>Aquí se reúnen la crónica, las reacciones de la prensa conservadora y progresista en los días siguientes y los ecos que el episodio siguió teniendo en el siglo XX.</p>',
+      en: '<h2>The Museum fire (1891)</h2><p>On the night of November 25, 1891, Mariano de Cavia published on the second page of <em>El Liberal</em> an account of a fire that was consuming the Prado Museum. It was fake: an imagined blaze meant to expose the neglect of the building —staff living quarters, braziers, kitchens and roofs of dry timber— and to spur Aureliano Linares Rivas, the newly appointed minister of Public Works.</p><p>This topic gathers the article, the reactions of the conservative and progressive press in the following days, and the echoes the episode kept having in the twentieth century.</p>'
+    },
     'Electra': {
-      es: '<h2><em>Electra</em> (1901)</h2><p>El 30 de enero de 1901 se estrenó en el Teatro Español de Madrid <em>Electra</em>, de Benito Pérez Galdós. La obra, leída como un alegato contra la influencia del clero, provocó una de las mayores conmociones de la vida pública española del cambio de siglo: aclamaciones al autor, algaradas en las calles y una intensa polémica en la prensa.</p><p>Aquí se reúnen las crónicas, críticas y noticias que los periódicos de Madrid y Barcelona publicaron en los días siguientes al estreno.</p>',
-      en: '<h2><em>Electra</em> (1901)</h2><p>On January 30, 1901, Benito Pérez Galdós’s <em>Electra</em> premiered at the Teatro Español in Madrid. Read as an indictment of clerical influence, the play caused one of the greatest public upheavals of turn-of-the-century Spain: ovations for the author, street riots and an intense press controversy.</p><p>This topic gathers the reports, reviews and news published by Madrid and Barcelona newspapers in the days after the premiere.</p>'
+      es: '<h2><em>Electra</em> (1901)</h2><p>El 30 de enero de 1901 se estrenó en el Teatro Español de Madrid <em>Electra</em>, de Benito Pérez Galdós. Nutrida de la actualidad —el caso Ubao, la boda de la princesa de Asturias y el debate sobre las órdenes religiosas—, la obra fue leída como un alegato contra la influencia del clero y provocó una de las mayores conmociones de la vida pública del cambio de siglo: aclamaciones al autor, algaradas en las calles y una intensa polémica en la prensa.</p><p>Aquí se reúnen las crónicas, críticas y noticias de los periódicos de Madrid y Barcelona en los días siguientes al estreno, que permiten estudiar también dónde y cómo situó cada diario la noticia en sus páginas.</p>',
+      en: '<h2><em>Electra</em> (1901)</h2><p>On January 30, 1901, Benito Pérez Galdós’s <em>Electra</em> premiered at the Teatro Español in Madrid. Drawing on current events —the Ubao case, the wedding of the Princess of Asturias and the debate over religious orders—, the play was read as an indictment of clerical influence and caused one of the greatest public upheavals of turn-of-the-century Spain: ovations for the author, street riots and an intense press controversy.</p><p>This topic gathers the reports, reviews and news published by Madrid and Barcelona newspapers in the days after the premiere, which also show where and how each paper placed the story on its pages.</p>'
+    },
+    'El suicidio de Larra': {
+      es: '<h2>El suicidio de Larra (1837)</h2><p>Mariano José de Larra se quitó la vida en su casa de Madrid el 13 de febrero de 1837, a los veintisiete años. Fue enterrado en el cementerio de Fuencarral, en un sepelio costeado por sus amigos en el que se dio a conocer el joven José Zorrilla. La prensa, sin embargo, apenas habló de su muerte.</p><p>Esta selección documenta ese silencio: incluye también los números que, pudiendo hacerlo, no mencionan el suicidio, señalados así en cada ficha.</p>',
+      en: '<h2>Larra’s suicide (1837)</h2><p>Mariano José de Larra took his own life at his home in Madrid on February 13, 1837, at the age of twenty-seven. He was buried in the Fuencarral cemetery, in a funeral paid for by his friends at which the young José Zorrilla made his name. The press, however, barely spoke of his death.</p><p>This selection documents that silence: it also includes the issues that could have mentioned the suicide but did not, flagged as such on each record.</p>'
+    },
+    'El traslado del cadáver de Larra': {
+      es: '<h2>Los traslados de Larra (1843 y 1902)</h2><p>En 1843, los restos de Larra pasaron del cementerio de Fuencarral al de San Nicolás, junto a los de Espronceda, por razones de salubridad más que de homenaje, y apenas un periódico dio cuenta de ello. En mayo de 1902, con motivo de la mayoría de edad de Alfonso XIII, fueron exhumados con los de Espronceda y Rosales, expuestos en el Museo del Prado y enterrados en el Panteón de Hombres Ilustres del XIX, en el cementerio de San Justo.</p><p>Aquí se reúnen las crónicas de ambos traslados.</p>',
+      en: '<h2>Larra’s reburials (1843 and 1902)</h2><p>In 1843, Larra’s remains were moved from the Fuencarral cemetery to that of San Nicolás, next to Espronceda’s, for reasons of public health rather than homage, and barely one newspaper reported it. In May 1902, to mark Alfonso XIII’s coming of age, they were exhumed together with those of Espronceda and Rosales, displayed at the Prado Museum and buried in the Pantheon of Illustrious Men of the Nineteenth Century, in the San Justo cemetery.</p><p>This topic gathers the press coverage of both reburials.</p>'
+    },
+    'El panteón de 1869': {
+      es: '<h2>El panteón de 1869</h2><p>Tras la Revolución de 1868, un decreto del 10 de junio de 1869 recuperó la vieja idea de un Panteón Nacional. El 20 de junio se llevaron a la iglesia de San Francisco el Grande los que se creían restos de catorce personalidades, de Quevedo y Calderón a Juan de Villanueva. Larra no estaba entre ellos.</p><p>La cobertura de aquellos días muestra quién merecía entonces un lugar en el olimpo de la nación y quién no.</p>',
+      en: '<h2>The 1869 pantheon</h2><p>After the Revolution of 1868, a decree of June 10, 1869 revived the old idea of a National Pantheon. On June 20, what were believed to be the remains of fourteen figures, from Quevedo and Calderón to Juan de Villanueva, were taken to the church of San Francisco el Grande. Larra was not among them.</p><p>The coverage of those days shows who then deserved a place in the nation’s Olympus, and who did not.</p>'
+    },
+    'El centenario de Larra': {
+      es: '<h2>El centenario de Larra (1909)</h2><p>El 24 de marzo de 1909, primer centenario de su nacimiento, el Ayuntamiento de Madrid descubrió una lápida en la casa de la calle de Santa Clara donde Larra había vivido y muerto. Asistieron, entre otros, Benavente, Galdós y Cavia, y los homenajes y columnas de aquellos días marcaron el comienzo de su resurrección como mito literario.</p><p>La selección incluye la prensa y las revistas del centenario y un eco posterior en <em>Hora de España</em> (1937).</p>',
+      en: '<h2>Larra’s centenary (1909)</h2><p>On March 24, 1909, the first centenary of his birth, Madrid City Council unveiled a plaque on the house on Calle de Santa Clara where Larra had lived and died. Benavente, Galdós and Cavia were among those present, and the tributes and columns of those days marked the beginning of his resurrection as a literary myth.</p><p>The selection includes the newspapers and magazines of the centenary and a later echo in <em>Hora de España</em> (1937).</p>'
     }
   };
+  const ORDEN = CASOS.flatMap(c => c.temas.map(t => t[0]));
   const MES = {es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],
                en:['January','February','March','April','May','June','July','August','September','October','November','December']};
   const BASE = 'https://miguelherranz.me/hemeroteca/';
-  const docs = await (await fetch('datos/coleccion.json')).json();
+  const docs = (await (await fetch('datos/coleccion.json')).json()).sort((a, b) => a.fecha.localeCompare(b.fecha) || a.cabecera.localeCompare(b.cabecera, 'es'));
   const $ = id => document.getElementById(id);
   const bi = (es, en) => `<span lang="es">${es}</span><span lang="en">${en}</span>`;
   const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const fecha = (iso, l) => { const [y, m, d] = iso.split('-').map(Number); return l === 'es' ? `${d} de ${MES.es[m-1]} de ${y}` : `${MES.en[m-1]} ${d}, ${y}`; };
+  const fecha = (iso, l) => { const [y, m, d] = iso.split('-').map(Number);
+    if (!m) return String(y);
+    if (!d) return l === 'es' ? `${MES.es[m-1]} de ${y}` : `${MES.en[m-1]} ${y}`;
+    return l === 'es' ? `${d} de ${MES.es[m-1]} de ${y}` : `${MES.en[m-1]} ${d}, ${y}`; };
   const pags = a => a.length === 1 ? `p. ${a[0]}` : `pp. ${a.join(', ')}`;
   const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 
   const uniq = k => [...new Set(docs.map(d => d[k]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es'));
   const opts = (el, vals, todos) => { el.innerHTML = `<option value="">${todos}</option>` + vals.map(v => `<option>${v}</option>`).join(''); };
-  opts($('f-tema'), uniq('tema'), 'Todos / All');
+  const temasOrd = [...ORDEN.filter(t => docs.some(d => d.tema === t)), ...uniq('tema').filter(t => !ORDEN.includes(t))];
+  opts($('f-tema'), temasOrd, 'Todos / All');
   opts($('f-cab'), uniq('cabecera'), 'Todos / All');
   opts($('f-ciu'), uniq('ciudad'), 'Todas / All');
-  const temas = uniq('tema');
-  if (temas.length === 1) $('f-tema').value = temas[0];
+  const temas = temasOrd;
+  $('f-tema').value = temas[0];
+  const nTema = t => docs.filter(d => d.tema === t).length;
+  $('casos').innerHTML = CASOS.map(c => `<article class="hm-case"><div class="num">${c.n}.</div><h3>${bi(c.es, c.en)}</h3><p class="lema">${bi(...LEMA[c.n])}</p><ul>${c.temas.filter(t => nTema(t[0])).map(t => `<li><button type="button" data-tema="${t[0]}">${bi(t[1], t[2])} <small>${nTema(t[0])}</small></button></li>`).join('')}</ul></article>`).join('');
+  $('casos').addEventListener('click', e => { const b = e.target.closest('button[data-tema]'); if (!b) return;
+    $('f-tema').value = b.dataset.tema; dia = ''; pintar().then(() => $('tema-wrap').scrollIntoView({behavior: 'smooth'})); });
 
   const cabs = uniq('cabecera').length, fs = docs.map(d => d.fecha).sort();
   $('stats').innerHTML = `<span><b>${docs.length}</b>${bi('documentos', 'documents')}</span><span><b>${cabs}</b>${bi('cabeceras', 'newspapers')}</span><span><b>${temas.length}</b>${bi(temas.length === 1 ? 'tema' : 'temas', temas.length === 1 ? 'topic' : 'topics')}</span><span><b>${fs[0].slice(0,4)}–${fs.at(-1).slice(0,4)}</b></span>`;
@@ -262,11 +325,12 @@
     $('count').innerHTML = bi(`${lista.length} ${lista.length === 1 ? 'documento' : 'documentos'}`, `${lista.length} ${lista.length === 1 ? 'document' : 'documents'}`)
       + (dia ? ` · ${bi(fecha(dia,'es'), fecha(dia,'en'))} <a href="#" id="quitar-dia">${bi('ver todos los días', 'show all days')}</a>` : '');
     if (dia) $('quitar-dia').onclick = e => { e.preventDefault(); dia = ''; pintar(); };
-    const dias = {};
-    lista.forEach(d => (dias[d.fecha] ||= []).push(d));
-    $('res').innerHTML = Object.entries(dias).map(([f, ds]) =>
+    const dias = new Map();
+    lista.forEach(d => { if (!dias.has(d.fecha)) dias.set(d.fecha, []); dias.get(d.fecha).push(d); });
+    $('res').innerHTML = [...dias].map(([f, ds]) =>
       `<h2 class="hm-day">${bi(fecha(f, 'es'), fecha(f, 'en'))}<small>${ds.length}</small></h2><div class="hm-grid">${ds.map(d => tarjeta(d, hits[d.id])).join('')}</div>`).join('');
     const tema = $('f-tema').value;
+    document.querySelectorAll('#casos button').forEach(b => b.setAttribute('aria-pressed', b.dataset.tema === tema));
     $('tema').innerHTML = TEMAS[tema] ? `<div lang="es">${TEMAS[tema].es}</div><div lang="en">${TEMAS[tema].en}</div>` : '';
     // Cobertura: documentos por día del tema elegido (sin filtrar por día ni por búsqueda)
     const base = docs.filter(d => !tema || d.tema === tema), cnt = {};

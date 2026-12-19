@@ -1,5 +1,1960 @@
 [
  {
+  "id": "diario-de-barcelona-1837-02-13",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Barcelona",
+  "ciudad": "Barcelona",
+  "fecha": "1837-02-13",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   8
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [
+   "No habla del suicidio · Anuncia su obra"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Barcelona 13 de febrero de 1837 - No habla del suicidio. Anuncia su obra.pdf"
+  ],
+  "pdf": "documentos/diario-de-barcelona-1837-02-13.pdf",
+  "texto": "textos/diario-de-barcelona-1837-02-13.txt",
+  "miniatura": "miniaturas/diario-de-barcelona-1837-02-13.webp"
+ },
+ {
+  "id": "el-mundo-1837-02-14",
+  "tema": "El suicidio de Larra",
+  "cabecera": "El Mundo",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-14",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Nuevos"
+  ],
+  "archivos": [
+   "El-Mundo-Madrid-1836-14-2-1837.pdf"
+  ],
+  "pdf": "documentos/el-mundo-1837-02-14.pdf",
+  "texto": "textos/el-mundo-1837-02-14.txt",
+  "miniatura": "miniaturas/el-mundo-1837-02-14.webp"
+ },
+ {
+  "id": "diario-de-madrid-1837-02-15",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-15",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Madrid 15 de febrero de 1837 - No habla del suicidio - 4.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1837-02-15.pdf",
+  "texto": "textos/diario-de-madrid-1837-02-15.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1837-02-15.webp"
+ },
+ {
+  "id": "eco-del-comercio-1837-02-15",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Eco del Comercio",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-15",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "Eco del comercio - 15 de febrero de 1837 - 4.pdf"
+  ],
+  "pdf": "documentos/eco-del-comercio-1837-02-15.pdf",
+  "texto": "textos/eco-del-comercio-1837-02-15.txt",
+  "miniatura": "miniaturas/eco-del-comercio-1837-02-15.webp"
+ },
+ {
+  "id": "el-espanol-1837-02-15",
+  "tema": "El suicidio de Larra",
+  "cabecera": "El Español",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-15",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El Español 15 de febrero de 1837 - 2.pdf"
+  ],
+  "pdf": "documentos/el-espanol-1837-02-15.pdf",
+  "texto": "textos/el-espanol-1837-02-15.txt",
+  "miniatura": "miniaturas/el-espanol-1837-02-15.webp"
+ },
+ {
+  "id": "revista-nacional-1837-02-15",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Revista Nacional",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-15",
+  "numero": "",
+  "paginas": [
+   2,
+   3,
+   3
+  ],
+  "destacadas": [
+   2,
+   3
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [
+   "Se hace eco de El Español 15.2",
+   "Viene de 2 · Se hace eco de El Español 15.2"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Revista Nacional 15 de febrero de 1837 - 2 - Se hace eco de El Español 15.2.pdf",
+   "Revista Nacional 15 de febrero de 1837 - 3.pdf",
+   "Revista Nacional 15 de febrero de 1837 - viene de 2 - 3 - Se hace eco de El Español 15.2.pdf"
+  ],
+  "pdf": "documentos/revista-nacional-1837-02-15.pdf",
+  "texto": "textos/revista-nacional-1837-02-15.txt",
+  "miniatura": "miniaturas/revista-nacional-1837-02-15.webp"
+ },
+ {
+  "id": "diario-de-madrid-1837-02-16",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-16",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Madrid 16 de febrero de 1837 - No habla del suicidio - 4.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1837-02-16.pdf",
+  "texto": "textos/diario-de-madrid-1837-02-16.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1837-02-16.webp"
+ },
+ {
+  "id": "el-mundo-1837-02-16",
+  "tema": "El suicidio de Larra",
+  "cabecera": "El Mundo",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-16",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   4
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Nuevos"
+  ],
+  "archivos": [
+   "El-Mundo-Madrid-1836-16-2-1837.pdf"
+  ],
+  "pdf": "documentos/el-mundo-1837-02-16.pdf",
+  "texto": "textos/el-mundo-1837-02-16.txt",
+  "miniatura": "miniaturas/el-mundo-1837-02-16.webp"
+ },
+ {
+  "id": "revista-nacional-1837-02-16",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Revista Nacional",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-16",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Nuevos"
+  ],
+  "archivos": [
+   "Revista Nacional 16 de febrero de 1837 - 1.pdf",
+   "Revista Nacional 16 de febrero de 1837 - 2.pdf",
+   "Revista-nacional-Madrid-1836-16-2-1837.pdf"
+  ],
+  "pdf": "documentos/revista-nacional-1837-02-16.pdf",
+  "texto": "textos/revista-nacional-1837-02-16.txt",
+  "miniatura": "miniaturas/revista-nacional-1837-02-16.webp"
+ },
+ {
+  "id": "diario-de-madrid-1837-02-17",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-17",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Madrid 17 de febrero de 1837 - No habla del suicidio - 4.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1837-02-17.pdf",
+  "texto": "textos/diario-de-madrid-1837-02-17.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1837-02-17.webp"
+ },
+ {
+  "id": "revista-nacional-1837-02-17",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Revista Nacional",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-17",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "Carta de lector"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Revista Nacional 17 de febrero de 1837 - Carta de lector - 4.pdf"
+  ],
+  "pdf": "documentos/revista-nacional-1837-02-17.pdf",
+  "texto": "textos/revista-nacional-1837-02-17.txt",
+  "miniatura": "miniaturas/revista-nacional-1837-02-17.webp"
+ },
+ {
+  "id": "eco-del-comercio-1837-02-18",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Eco del Comercio",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-18",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "Eco del comercio - 18 de febrero de 1837 - 4.pdf"
+  ],
+  "pdf": "documentos/eco-del-comercio-1837-02-18.pdf",
+  "texto": "textos/eco-del-comercio-1837-02-18.txt",
+  "miniatura": "miniaturas/eco-del-comercio-1837-02-18.webp"
+ },
+ {
+  "id": "eco-del-comercio-1837-02-19",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Eco del Comercio",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-19",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "Eco del comercio - 19 de febrero de 1837 - 4.pdf"
+  ],
+  "pdf": "documentos/eco-del-comercio-1837-02-19.pdf",
+  "texto": "textos/eco-del-comercio-1837-02-19.txt",
+  "miniatura": "miniaturas/eco-del-comercio-1837-02-19.webp"
+ },
+ {
+  "id": "el-matamoscas-1837-02-19",
+  "tema": "El suicidio de Larra",
+  "cabecera": "El Matamoscas",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-19",
+  "numero": "",
+  "paginas": [
+   12,
+   13
+  ],
+  "destacadas": [
+   12,
+   13
+  ],
+  "menciones": [
+   12,
+   13
+  ],
+  "miniatura_pagina": 12,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El matamoscas - 19 de febrero de 1837 - 12.pdf",
+   "El matamoscas - 19 de febrero de 1837 - 13.pdf"
+  ],
+  "pdf": "documentos/el-matamoscas-1837-02-19.pdf",
+  "texto": "textos/el-matamoscas-1837-02-19.txt",
+  "miniatura": "miniaturas/el-matamoscas-1837-02-19.webp"
+ },
+ {
+  "id": "diario-de-madrid-1837-02-21",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-21",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Madrid 21 de febrero de 1837 - No habla del suicidio - 4.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1837-02-21.pdf",
+  "texto": "textos/diario-de-madrid-1837-02-21.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1837-02-21.webp"
+ },
+ {
+  "id": "el-espanol-1837-02-22",
+  "tema": "El suicidio de Larra",
+  "cabecera": "El Español",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-22",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "Carta al director"
+  ],
+  "grupo": [],
+  "archivos": [
+   "El Español 22 de febrero de 1837 - 4 - Carta al director.pdf"
+  ],
+  "pdf": "documentos/el-espanol-1837-02-22.pdf",
+  "texto": "textos/el-espanol-1837-02-22.txt",
+  "miniatura": "miniaturas/el-espanol-1837-02-22.webp"
+ },
+ {
+  "id": "diario-de-madrid-1837-02-23",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-23",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Madrid 23 de febrero de 1837 - No habla del suicidio - 4.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1837-02-23.pdf",
+  "texto": "textos/diario-de-madrid-1837-02-23.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1837-02-23.webp"
+ },
+ {
+  "id": "revista-nacional-1837-02-27",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Revista Nacional",
+  "ciudad": "Madrid",
+  "fecha": "1837-02-27",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Sigue en 2"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Revista Nacional 27 de febrero de 1837 - 1 - Sigue en 2.pdf",
+   "Revista Nacional 27 de febrero de 1837 - 2.pdf"
+  ],
+  "pdf": "documentos/revista-nacional-1837-02-27.pdf",
+  "texto": "textos/revista-nacional-1837-02-27.txt",
+  "miniatura": "miniaturas/revista-nacional-1837-02-27.webp"
+ },
+ {
+  "id": "eco-del-comercio-1837-03-08",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Eco del Comercio",
+  "ciudad": "Madrid",
+  "fecha": "1837-03-08",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "Hace referencia a una traducción"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Eco del comercio - 8 de marzo de 1837 - 4 - Hace referencia a una traducción.pdf"
+  ],
+  "pdf": "documentos/eco-del-comercio-1837-03-08.pdf",
+  "texto": "textos/eco-del-comercio-1837-03-08.txt",
+  "miniatura": "miniaturas/eco-del-comercio-1837-03-08.webp"
+ },
+ {
+  "id": "diario-de-madrid-1837-03-15",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1837-03-15",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Madrid 15 de marzo de 1837 - No habla del suicidio - 4.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1837-03-15.pdf",
+  "texto": "textos/diario-de-madrid-1837-03-15.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1837-03-15.webp"
+ },
+ {
+  "id": "el-guardia-nacional-1837-03-20",
+  "tema": "El suicidio de Larra",
+  "cabecera": "El Guardia Nacional",
+  "ciudad": "Barcelona",
+  "fecha": "1837-03-20",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El Guardia Nacional (Barcelona) - 20 de marzo de 1837 - 2.pdf"
+  ],
+  "pdf": "documentos/el-guardia-nacional-1837-03-20.pdf",
+  "texto": "textos/el-guardia-nacional-1837-03-20.txt",
+  "miniatura": "miniaturas/el-guardia-nacional-1837-03-20.webp"
+ },
+ {
+  "id": "diario-de-barcelona-1837-03-30",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Barcelona",
+  "ciudad": "Barcelona",
+  "fecha": "1837-03-30",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "destacadas": [],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [
+   "No habla del suicidio, menciona a su mujer"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Barcelona - 30 de marzo de 1837. No habla del suicidio, menciona a su mujer.pdf"
+  ],
+  "pdf": "documentos/diario-de-barcelona-1837-03-30.pdf",
+  "texto": "textos/diario-de-barcelona-1837-03-30.txt",
+  "miniatura": "miniaturas/diario-de-barcelona-1837-03-30.webp"
+ },
+ {
+  "id": "diario-de-madrid-1837-03-31",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1837-03-31",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Madrid 31 de marzo de 1837 - No habla del suicidio - 4.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1837-03-31.pdf",
+  "texto": "textos/diario-de-madrid-1837-03-31.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1837-03-31.webp"
+ },
+ {
+  "id": "diario-de-madrid-1837-04-03",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1837-04-03",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Madrid 3 de abril de 1837 - No habla del suicidio - 4.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1837-04-03.pdf",
+  "texto": "textos/diario-de-madrid-1837-04-03.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1837-04-03.webp"
+ },
+ {
+  "id": "el-espanol-1837-04-03",
+  "tema": "El suicidio de Larra",
+  "cabecera": "El Español",
+  "ciudad": "Madrid",
+  "fecha": "1837-04-03",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "El Español 3 de abril de 1837 - 4 - No habla del suicidio.pdf"
+  ],
+  "pdf": "documentos/el-espanol-1837-04-03.pdf",
+  "texto": "textos/el-espanol-1837-04-03.txt",
+  "miniatura": "miniaturas/el-espanol-1837-04-03.webp"
+ },
+ {
+  "id": "diario-de-madrid-1837-04-07",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1837-04-07",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Madrid 7 de abril de 1837 - No habla del suicidio - 4.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1837-04-07.pdf",
+  "texto": "textos/diario-de-madrid-1837-04-07.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1837-04-07.webp"
+ },
+ {
+  "id": "el-espanol-1837-04-23",
+  "tema": "El suicidio de Larra",
+  "cabecera": "El Español",
+  "ciudad": "Madrid",
+  "fecha": "1837-04-23",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio · Sólo le menciona"
+  ],
+  "grupo": [],
+  "archivos": [
+   "El Español 23 de abril de 1837 - 4 - No habla del suicidio. Sólo le menciona .pdf"
+  ],
+  "pdf": "documentos/el-espanol-1837-04-23.pdf",
+  "texto": "textos/el-espanol-1837-04-23.txt",
+  "miniatura": "miniaturas/el-espanol-1837-04-23.webp"
+ },
+ {
+  "id": "eco-del-comercio-1837-04-30",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Eco del Comercio",
+  "ciudad": "Madrid",
+  "fecha": "1837-04-30",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "La losa"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Eco del comercio - 30 de abril de 1837 - 4 - La losa.pdf"
+  ],
+  "pdf": "documentos/eco-del-comercio-1837-04-30.pdf",
+  "texto": "textos/eco-del-comercio-1837-04-30.txt",
+  "miniatura": "miniaturas/eco-del-comercio-1837-04-30.webp"
+ },
+ {
+  "id": "diario-de-madrid-1837-05-05",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1837-05-05",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Madrid 5 de mayo de 1837 - No habla del suicidio - 4.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1837-05-05.pdf",
+  "texto": "textos/diario-de-madrid-1837-05-05.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1837-05-05.webp"
+ },
+ {
+  "id": "diario-de-madrid-1837-05-18",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1837-05-18",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Madrid 18 de mayo 1837 - 4 - No habla del suicidio.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1837-05-18.pdf",
+  "texto": "textos/diario-de-madrid-1837-05-18.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1837-05-18.webp"
+ },
+ {
+  "id": "diario-de-madrid-1837-05-21",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1837-05-21",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Es un anuncio judicial"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Madrid 21 de mayo de 1837 - Es un anuncio judicial - 1.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1837-05-21.pdf",
+  "texto": "textos/diario-de-madrid-1837-05-21.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1837-05-21.webp"
+ },
+ {
+  "id": "el-guardia-nacional-1837-05-22",
+  "tema": "El suicidio de Larra",
+  "cabecera": "El Guardia Nacional",
+  "ciudad": "Barcelona",
+  "fecha": "1837-05-22",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El Guardia Nacional (Barcelona) - 22 de mayo de 1837 - 2.pdf"
+  ],
+  "pdf": "documentos/el-guardia-nacional-1837-05-22.pdf",
+  "texto": "textos/el-guardia-nacional-1837-05-22.txt",
+  "miniatura": "miniaturas/el-guardia-nacional-1837-05-22.webp"
+ },
+ {
+  "id": "el-espanol-1837-06-14",
+  "tema": "El suicidio de Larra",
+  "cabecera": "El Español",
+  "ciudad": "Madrid",
+  "fecha": "1837-06-14",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Se menciona una elegía"
+  ],
+  "grupo": [],
+  "archivos": [
+   "El Español 14 de junio de 1837 - 1 - Se menciona una elegía.pdf"
+  ],
+  "pdf": "documentos/el-espanol-1837-06-14.pdf",
+  "texto": "textos/el-espanol-1837-06-14.txt",
+  "miniatura": "miniaturas/el-espanol-1837-06-14.webp"
+ },
+ {
+  "id": "diario-del-gobierno-de-la-republica-mexicana-1837-08-11",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario del Gobierno de la República Mexicana",
+  "ciudad": "México",
+  "fecha": "1837-08-11",
+  "numero": "",
+  "paginas": [
+   409,
+   410
+  ],
+  "destacadas": [
+   409,
+   410
+  ],
+  "menciones": [
+   409
+  ],
+  "miniatura_pagina": 409,
+  "completo": false,
+  "notas": [
+   "No habla de la muerte"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario del Gobierno de la República Mexicana - 11 de agosto de 1837 - 409 - No habla de la muerte.pdf",
+   "Diario del Gobierno de la República Mexicana - 11 de agosto de 1837 - 410 - No habla de la muerte.pdf"
+  ],
+  "pdf": "documentos/diario-del-gobierno-de-la-republica-mexicana-1837-08-11.pdf",
+  "texto": "textos/diario-del-gobierno-de-la-republica-mexicana-1837-08-11.txt",
+  "miniatura": "miniaturas/diario-del-gobierno-de-la-republica-mexicana-1837-08-11.webp"
+ },
+ {
+  "id": "observatorio-pintoresco-1837-08-15",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Observatorio Pintoresco",
+  "ciudad": "Madrid",
+  "fecha": "1837-08-15",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [
+   "No habla del suicidio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Observatorio pintoresco - 15 de agosto de 1837 - 2 - No habla del suicidio.pdf"
+  ],
+  "pdf": "documentos/observatorio-pintoresco-1837-08-15.pdf",
+  "texto": "textos/observatorio-pintoresco-1837-08-15.txt",
+  "miniatura": "miniaturas/observatorio-pintoresco-1837-08-15.webp"
+ },
+ {
+  "id": "el-castellano-1837-11-29",
+  "tema": "El suicidio de Larra",
+  "cabecera": "El Castellano",
+  "ciudad": "Madrid",
+  "fecha": "1837-11-29",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [
+   "Se le menciona en una carta al editor"
+  ],
+  "grupo": [],
+  "archivos": [
+   "El Castellano - 29 de noviembre - Se le menciona en una carta al editor - 2.pdf"
+  ],
+  "pdf": "documentos/el-castellano-1837-11-29.pdf",
+  "texto": "textos/el-castellano-1837-11-29.txt",
+  "miniatura": "miniaturas/el-castellano-1837-11-29.webp"
+ },
+ {
+  "id": "la-moda-1837-12-09",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Moda",
+  "ciudad": "Buenos Aires",
+  "fecha": "1837-12-09",
+  "numero": "4",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "destacadas": [],
+  "menciones": [],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X La-Moda_04.pdf"
+  ],
+  "pdf": "documentos/la-moda-1837-12-09.pdf",
+  "texto": "textos/la-moda-1837-12-09.txt",
+  "miniatura": "miniaturas/la-moda-1837-12-09.webp"
+ },
+ {
+  "id": "diario-de-barcelona-1838-07-02",
+  "tema": "El suicidio de Larra",
+  "cabecera": "Diario de Barcelona",
+  "ciudad": "Barcelona",
+  "fecha": "1838-07-02",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "destacadas": [],
+  "menciones": [
+   4,
+   5,
+   8
+  ],
+  "miniatura_pagina": 4,
+  "completo": true,
+  "notas": [
+   "Habla del malogrado Larra en un anuncio"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Diario de Barcelona - 2 de julio de 1838 - Habla del malogrado Larra en un anuncio.pdf"
+  ],
+  "pdf": "documentos/diario-de-barcelona-1838-07-02.pdf",
+  "texto": "textos/diario-de-barcelona-1838-07-02.txt",
+  "miniatura": "miniaturas/diario-de-barcelona-1838-07-02.webp"
+ },
+ {
+  "id": "el-espectador-1842-03-09",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Espectador",
+  "ciudad": "Madrid",
+  "fecha": "1842-03-09",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "El espectador - 9 de marzo de 1842 - 4.pdf"
+  ],
+  "pdf": "documentos/el-espectador-1842-03-09.pdf",
+  "texto": "textos/el-espectador-1842-03-09.txt",
+  "miniatura": "miniaturas/el-espectador-1842-03-09.webp"
+ },
+ {
+  "id": "fray-gerundio-1842-03-09",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "Fray Gerundio",
+  "ciudad": "Madrid",
+  "fecha": "1842-03-09",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "Fray Gerundio - 9 de marzo de 1842 - 1.pdf"
+  ],
+  "pdf": "documentos/fray-gerundio-1842-03-09.pdf",
+  "texto": "textos/fray-gerundio-1842-03-09.txt",
+  "miniatura": "miniaturas/fray-gerundio-1842-03-09.webp"
+ },
+ {
+  "id": "eco-del-comercio-1843-02-09",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "Eco del Comercio",
+  "ciudad": "Madrid",
+  "fecha": "1843-02-09",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "Se anuncia"
+  ],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "Ecos del comercio - 9 de febrero de 1843 - 4 - Se anuncia.pdf"
+  ],
+  "pdf": "documentos/eco-del-comercio-1843-02-09.pdf",
+  "texto": "textos/eco-del-comercio-1843-02-09.txt",
+  "miniatura": "miniaturas/eco-del-comercio-1843-02-09.webp"
+ },
+ {
+  "id": "el-nuevo-avisador-1843-02-11",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Nuevo Avisador",
+  "ciudad": "Madrid",
+  "fecha": "1843-02-11",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Anuncia misa y traslado"
+  ],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "El nuevo avisador - 11 de febrero de 1843 - 1 - Anuncia misa y traslado.pdf"
+  ],
+  "pdf": "documentos/el-nuevo-avisador-1843-02-11.pdf",
+  "texto": "textos/el-nuevo-avisador-1843-02-11.txt",
+  "miniatura": "miniaturas/el-nuevo-avisador-1843-02-11.webp"
+ },
+ {
+  "id": "diario-de-madrid-1843-02-12",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "Diario de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1843-02-12",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "Diario de Madrid - 12 de febrero de 1843 - 2.pdf"
+  ],
+  "pdf": "documentos/diario-de-madrid-1843-02-12.pdf",
+  "texto": "textos/diario-de-madrid-1843-02-12.txt",
+  "miniatura": "miniaturas/diario-de-madrid-1843-02-12.webp"
+ },
+ {
+  "id": "el-constitucional-1843-02-12",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Constitucional",
+  "ciudad": "Barcelona",
+  "fecha": "1843-02-12",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Alguien se ofrece a costear gastos del traslado"
+  ],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "El constitucional de Barcelona - 12 de febrero de 1843 - 1 - Alguien se ofrece a costear gastos del traslado.pdf"
+  ],
+  "pdf": "documentos/el-constitucional-1843-02-12.pdf",
+  "texto": "textos/el-constitucional-1843-02-12.txt",
+  "miniatura": "miniaturas/el-constitucional-1843-02-12.webp"
+ },
+ {
+  "id": "el-corresponsal-1843-02-12",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Corresponsal",
+  "ciudad": "Madrid",
+  "fecha": "1843-02-12",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "Apenas se conserva"
+  ],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "El corresponsal - 12 de febrero de 1843 - 4 - Apenas se conserva.pdf"
+  ],
+  "pdf": "documentos/el-corresponsal-1843-02-12.pdf",
+  "texto": "textos/el-corresponsal-1843-02-12.txt",
+  "miniatura": "miniaturas/el-corresponsal-1843-02-12.webp"
+ },
+ {
+  "id": "el-imparcial-1843-02-12-barcelona",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Barcelona",
+  "fecha": "1843-02-12",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "El Imparcial Barcelona - 12 de febrero de 1843 - 1.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1843-02-12-barcelona.pdf",
+  "texto": "textos/el-imparcial-1843-02-12-barcelona.txt",
+  "miniatura": "miniaturas/el-imparcial-1843-02-12-barcelona.webp"
+ },
+ {
+  "id": "el-nuevo-avisador-1843-02-12",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Nuevo Avisador",
+  "ciudad": "Madrid",
+  "fecha": "1843-02-12",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Anuncia misa y traslado"
+  ],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "El nuevo avisador - 12 de febrero de 1843 - 1 - Anuncia misa y traslado.pdf"
+  ],
+  "pdf": "documentos/el-nuevo-avisador-1843-02-12.pdf",
+  "texto": "textos/el-nuevo-avisador-1843-02-12.txt",
+  "miniatura": "miniaturas/el-nuevo-avisador-1843-02-12.webp"
+ },
+ {
+  "id": "el-espectador-1843-02-13",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Espectador",
+  "ciudad": "Madrid",
+  "fecha": "1843-02-13",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "Se suspende por mal tiempo"
+  ],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "El espectador - 13 de febrero de 1843 - 4 - Se suspende por mal tiempo.pdf"
+  ],
+  "pdf": "documentos/el-espectador-1843-02-13.pdf",
+  "texto": "textos/el-espectador-1843-02-13.txt",
+  "miniatura": "miniaturas/el-espectador-1843-02-13.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1843-02-13",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1843-02-13",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "El Heraldo de Madrid - 13 de febrero de 1843 - 4.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1843-02-13.pdf",
+  "texto": "textos/heraldo-de-madrid-1843-02-13.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1843-02-13.webp"
+ },
+ {
+  "id": "el-reflejo-1843-02-16",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Reflejo",
+  "ciudad": "Madrid",
+  "fecha": "1843-02-16",
+  "numero": "",
+  "paginas": [
+   8
+  ],
+  "destacadas": [
+   8
+  ],
+  "menciones": [],
+  "miniatura_pagina": 8,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "El reflejo - Revista literaria - 16 de febrero de 1843 - 8.pdf"
+  ],
+  "pdf": "documentos/el-reflejo-1843-02-16.pdf",
+  "texto": "textos/el-reflejo-1843-02-16.txt",
+  "miniatura": "miniaturas/el-reflejo-1843-02-16.webp"
+ },
+ {
+  "id": "el-anfion-matritense-1843-02-22",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Anfión Matritense",
+  "ciudad": "Madrid",
+  "fecha": "1843-02-22",
+  "numero": "",
+  "paginas": [
+   8
+  ],
+  "destacadas": [
+   8
+  ],
+  "menciones": [
+   8
+  ],
+  "miniatura_pagina": 8,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "El anfión matritense - 22 de febrero de 1843 - 8.pdf"
+  ],
+  "pdf": "documentos/el-anfion-matritense-1843-02-22.pdf",
+  "texto": "textos/el-anfion-matritense-1843-02-22.txt",
+  "miniatura": "miniaturas/el-anfion-matritense-1843-02-22.webp"
+ },
+ {
+  "id": "el-espectador-1843-03-19",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Espectador",
+  "ciudad": "Madrid",
+  "fecha": "1843-03-19",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "Se menciona aquí un panteón que no se hace"
+  ],
+  "grupo": [
+   "Primer traslado - 1843"
+  ],
+  "archivos": [
+   "El espectador - 19 de marzo de 1843 - 4 - Se menciona aquí un panteón que no se hace.pdf"
+  ],
+  "pdf": "documentos/el-espectador-1843-03-19.pdf",
+  "texto": "textos/el-espectador-1843-03-19.txt",
+  "miniatura": "miniaturas/el-espectador-1843-03-19.webp"
+ },
+ {
+  "id": "diario-oficial-de-avisos-de-madrid-1869-06-20",
+  "tema": "El panteón de 1869",
+  "cabecera": "Diario Oficial de Avisos de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1869-06-20",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "Diario-oficial-de-avisos-de-Madrid-20-6-1869.pdf"
+  ],
+  "pdf": "documentos/diario-oficial-de-avisos-de-madrid-1869-06-20.pdf",
+  "texto": "textos/diario-oficial-de-avisos-de-madrid-1869-06-20.txt",
+  "miniatura": "miniaturas/diario-oficial-de-avisos-de-madrid-1869-06-20.webp"
+ },
+ {
+  "id": "el-imparcial-1869-06-20",
+  "tema": "El panteón de 1869",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1869-06-20",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   3,
+   4
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El-Imparcial-Madrid-1867-20-6-1869.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1869-06-20.pdf",
+  "texto": "textos/el-imparcial-1869-06-20.txt",
+  "miniatura": "miniaturas/el-imparcial-1869-06-20.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1869-06-20",
+  "tema": "El panteón de 1869",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1869-06-20",
+  "numero": "4.229",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   3
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La-Correspondencia-de-Espana-20-6-1869-n-o-4-229.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1869-06-20.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1869-06-20.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1869-06-20.webp"
+ },
+ {
+  "id": "la-cosa-publica-1869-06-20",
+  "tema": "El panteón de 1869",
+  "cabecera": "La Cosa Pública",
+  "ciudad": "Madrid",
+  "fecha": "1869-06-20",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La-Cosa-publica-20-6-1869.pdf"
+  ],
+  "pdf": "documentos/la-cosa-publica-1869-06-20.pdf",
+  "texto": "textos/la-cosa-publica-1869-06-20.txt",
+  "miniatura": "miniaturas/la-cosa-publica-1869-06-20.webp"
+ },
+ {
+  "id": "la-discusion-1869-06-20",
+  "tema": "El panteón de 1869",
+  "cabecera": "La Discusión",
+  "ciudad": "Madrid",
+  "fecha": "1869-06-20",
+  "numero": "219",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La-Discusion-Madrid-1856-20-6-1869-n-o-219.pdf"
+  ],
+  "pdf": "documentos/la-discusion-1869-06-20.pdf",
+  "texto": "textos/la-discusion-1869-06-20.txt",
+  "miniatura": "miniaturas/la-discusion-1869-06-20.webp"
+ },
+ {
+  "id": "la-iberia-1869-06-20",
+  "tema": "El panteón de 1869",
+  "cabecera": "La Iberia",
+  "ciudad": "Madrid",
+  "fecha": "1869-06-20",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   3,
+   4
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La-Iberia-Madrid-1868-20-6-1869.pdf"
+  ],
+  "pdf": "documentos/la-iberia-1869-06-20.pdf",
+  "texto": "textos/la-iberia-1869-06-20.txt",
+  "miniatura": "miniaturas/la-iberia-1869-06-20.webp"
+ },
+ {
+  "id": "la-independencia-espanola-1869-06-20",
+  "tema": "El panteón de 1869",
+  "cabecera": "La Independencia Española",
+  "ciudad": "Madrid",
+  "fecha": "1869-06-20",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   3
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La-Independencia-espanola-Madrid-1869-20-6-1869.pdf"
+  ],
+  "pdf": "documentos/la-independencia-espanola-1869-06-20.pdf",
+  "texto": "textos/la-independencia-espanola-1869-06-20.txt",
+  "miniatura": "miniaturas/la-independencia-espanola-1869-06-20.webp"
+ },
+ {
+  "id": "la-epoca-1869-06-20",
+  "tema": "El panteón de 1869",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1869-06-20",
+  "numero": "6.620",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   3,
+   4
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La-Epoca-Madrid-1849-20-6-1869-n-o-6-620.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1869-06-20.pdf",
+  "texto": "textos/la-epoca-1869-06-20.txt",
+  "miniatura": "miniaturas/la-epoca-1869-06-20.webp"
+ },
+ {
+  "id": "la-regeneracion-1869-06-21",
+  "tema": "El panteón de 1869",
+  "cabecera": "La Regeneración",
+  "ciudad": "Madrid",
+  "fecha": "1869-06-21",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2,
+   4
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La-Regeneracion-Madrid-21-6-1869.pdf"
+  ],
+  "pdf": "documentos/la-regeneracion-1869-06-21.pdf",
+  "texto": "textos/la-regeneracion-1869-06-21.txt",
+  "miniatura": "miniaturas/la-regeneracion-1869-06-21.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1869-06-22",
+  "tema": "El panteón de 1869",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1869-06-22",
+  "numero": "4.231",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La-Correspondencia-de-Espana-22-6-1869-n-o-4-231.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1869-06-22.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1869-06-22.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1869-06-22.webp"
+ },
+ {
+  "id": "la-cosa-publica-1869-06-22",
+  "tema": "El panteón de 1869",
+  "cabecera": "La Cosa Pública",
+  "ciudad": "Madrid",
+  "fecha": "1869-06-22",
+  "numero": "172",
+  "paginas": [
+   1
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "pdf.pdf"
+  ],
+  "pdf": "documentos/la-cosa-publica-1869-06-22.pdf",
+  "texto": "textos/la-cosa-publica-1869-06-22.txt",
+  "miniatura": "miniaturas/la-cosa-publica-1869-06-22.webp"
+ },
+ {
+  "id": "la-independencia-espanola-1869-06-22",
+  "tema": "El panteón de 1869",
+  "cabecera": "La Independencia Española",
+  "ciudad": "Madrid",
+  "fecha": "1869-06-22",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "pdf (1).pdf"
+  ],
+  "pdf": "documentos/la-independencia-espanola-1869-06-22.pdf",
+  "texto": "textos/la-independencia-espanola-1869-06-22.txt",
+  "miniatura": "miniaturas/la-independencia-espanola-1869-06-22.webp"
+ },
+ {
+  "id": "los-lunes-de-el-imparcial-1874",
+  "tema": "El panteón de 1869",
+  "cabecera": "Los Lunes de El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1874",
+  "numero": "2.663",
+  "paginas": [
+   1
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Fecha por confirmar"
+  ],
+  "grupo": [],
+  "archivos": [
+   "pdf (2).pdf"
+  ],
+  "pdf": "documentos/los-lunes-de-el-imparcial-1874.pdf",
+  "texto": "textos/los-lunes-de-el-imparcial-1874.txt",
+  "miniatura": "miniaturas/los-lunes-de-el-imparcial-1874.webp"
+ },
+ {
+  "id": "el-tiempo-1874-10-14",
+  "tema": "El panteón de 1869",
+  "cabecera": "El Tiempo",
+  "ciudad": "Madrid",
+  "fecha": "1874-10-14",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   3,
+   4
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El-Tiempo-Madrid-1870-14-10-1874.pdf"
+  ],
+  "pdf": "documentos/el-tiempo-1874-10-14.pdf",
+  "texto": "textos/el-tiempo-1874-10-14.txt",
+  "miniatura": "miniaturas/el-tiempo-1874-10-14.webp"
+ },
+ {
   "id": "el-progreso-1884-10-16",
   "tema": "Electra",
   "cabecera": "El Progreso",
@@ -26,6 +1981,1045 @@
   "pdf": "documentos/el-progreso-1884-10-16.pdf",
   "texto": "textos/el-progreso-1884-10-16.txt",
   "miniatura": "miniaturas/el-progreso-1884-10-16.webp"
+ },
+ {
+  "id": "el-liberal-1891-11-25",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-25",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2,
+   3
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Completos",
+   "Leídos"
+  ],
+  "archivos": [
+   "El-Liberal-Madrid-1879-25-11-1891.pdf",
+   "El liberal 25 de noviembre de 1891 -2.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1891-11-25.pdf",
+  "texto": "textos/el-liberal-1891-11-25.txt",
+  "miniatura": "miniaturas/el-liberal-1891-11-25.webp"
+ },
+ {
+  "id": "la-union-catolica-1891-11-25",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Unión Católica",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-25",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Del mismo día"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "La unión católica 25 de noviembre de 1891 - 1 - Del mismo día.pdf"
+  ],
+  "pdf": "documentos/la-union-catolica-1891-11-25.pdf",
+  "texto": "textos/la-union-catolica-1891-11-25.txt",
+  "miniatura": "miniaturas/la-union-catolica-1891-11-25.webp"
+ },
+ {
+  "id": "la-epoca-1891-11-25",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-25",
+  "numero": "14.093",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Completos"
+  ],
+  "archivos": [
+   "La-Epoca-Madrid-1849-25-11-1891-n-o-14-093.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1891-11-25.pdf",
+  "texto": "textos/la-epoca-1891-11-25.txt",
+  "miniatura": "miniaturas/la-epoca-1891-11-25.webp"
+ },
+ {
+  "id": "el-correo-militar-1891-11-26",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Correo Militar",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-26",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El Correo Militar 26 de noviembre de 1891 -1.pdf"
+  ],
+  "pdf": "documentos/el-correo-militar-1891-11-26.pdf",
+  "texto": "textos/el-correo-militar-1891-11-26.txt",
+  "miniatura": "miniaturas/el-correo-militar-1891-11-26.webp"
+ },
+ {
+  "id": "el-liberal-1891-11-26",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-26",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Respuesta de Cavia"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El liberal 26 de noviembre de 1891 - 1 - Respuesta de Cavia.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1891-11-26.pdf",
+  "texto": "textos/el-liberal-1891-11-26.txt",
+  "miniatura": "miniaturas/el-liberal-1891-11-26.webp"
+ },
+ {
+  "id": "el-siglo-futuro-1891-11-26",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Siglo Futuro",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-26",
+  "numero": "5.029",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El-Siglo-futuro-26-11-1891-n-o-5-029.pdf"
+  ],
+  "pdf": "documentos/el-siglo-futuro-1891-11-26.pdf",
+  "texto": "textos/el-siglo-futuro-1891-11-26.txt",
+  "miniatura": "miniaturas/el-siglo-futuro-1891-11-26.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1891-11-26",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-26",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "La correspondencia de España 26 de noviembre de 1891 - 2.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1891-11-26.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1891-11-26.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1891-11-26.webp"
+ },
+ {
+  "id": "la-epoca-1891-11-26",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-26",
+  "numero": "14.094",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Completos"
+  ],
+  "archivos": [
+   "La-Epoca-Madrid-1849-26-11-1891-n-o-14-094.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1891-11-26.pdf",
+  "texto": "textos/la-epoca-1891-11-26.txt",
+  "miniatura": "miniaturas/la-epoca-1891-11-26.webp"
+ },
+ {
+  "id": "el-siglo-futuro-1891-11-27",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Siglo Futuro",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-27",
+  "numero": "5.030",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   3,
+   4
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El-Siglo-futuro-27-11-1891-n-o-5-030.pdf"
+  ],
+  "pdf": "documentos/el-siglo-futuro-1891-11-27.pdf",
+  "texto": "textos/el-siglo-futuro-1891-11-27.txt",
+  "miniatura": "miniaturas/el-siglo-futuro-1891-11-27.webp"
+ },
+ {
+  "id": "el-liberal-1891-11-28",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-28",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [
+   "Firmado por otra persona · No Cavia"
+  ],
+  "grupo": [
+   "Completos",
+   "Leídos"
+  ],
+  "archivos": [
+   "El-Liberal-Madrid-1879-28-11-1891.pdf",
+   "El liberal 28 de noviembre de 1891 - 1 - Firmado por otra persona - no Cavia.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1891-11-28.pdf",
+  "texto": "textos/el-liberal-1891-11-28.txt",
+  "miniatura": "miniaturas/el-liberal-1891-11-28.webp"
+ },
+ {
+  "id": "la-epoca-1891-11-28",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-28",
+  "numero": "14.096",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Completos"
+  ],
+  "archivos": [
+   "La-Epoca-Madrid-1849-28-11-1891-n-o-14-096.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1891-11-28.pdf",
+  "texto": "textos/la-epoca-1891-11-28.txt",
+  "miniatura": "miniaturas/la-epoca-1891-11-28.webp"
+ },
+ {
+  "id": "las-dominicales-del-libre-pensamiento-1891-11-28",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "Las Dominicales del Libre Pensamiento",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-28",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   3
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Completos"
+  ],
+  "archivos": [
+   "Las-Dominicales-del-libre-pensamiento-28-11-1891.pdf"
+  ],
+  "pdf": "documentos/las-dominicales-del-libre-pensamiento-1891-11-28.pdf",
+  "texto": "textos/las-dominicales-del-libre-pensamiento-1891-11-28.txt",
+  "miniatura": "miniaturas/las-dominicales-del-libre-pensamiento-1891-11-28.webp"
+ },
+ {
+  "id": "el-liberal-1891-11-29",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-29",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Noticia a 3 columnas"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El liberal 29 de noviembre de 1891 - 1 - Noticia a 3 columnas.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1891-11-29.pdf",
+  "texto": "textos/el-liberal-1891-11-29.txt",
+  "miniatura": "miniaturas/el-liberal-1891-11-29.webp"
+ },
+ {
+  "id": "la-justicia-1891-11-29",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Justicia",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-29",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Completos"
+  ],
+  "archivos": [
+   "La-Justicia-Madrid-1888-29-11-1891.pdf"
+  ],
+  "pdf": "documentos/la-justicia-1891-11-29.pdf",
+  "texto": "textos/la-justicia-1891-11-29.txt",
+  "miniatura": "miniaturas/la-justicia-1891-11-29.webp"
+ },
+ {
+  "id": "la-epoca-1891-11-29",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-29",
+  "numero": "",
+  "paginas": [
+   1,
+   3
+  ],
+  "destacadas": [
+   1,
+   3
+  ],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Noticia visita ministro",
+   "Tangencial"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "La época 29 de noviembre de 1891 - 1 - Noticia visita ministro.pdf",
+   "La época 29 de noviembre de 1891 - 3 - Tangencial.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1891-11-29.pdf",
+  "texto": "textos/la-epoca-1891-11-29.txt",
+  "miniatura": "miniaturas/la-epoca-1891-11-29.webp"
+ },
+ {
+  "id": "la-dinastia-1891-11-30",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Dinastía",
+  "ciudad": "Barcelona",
+  "fecha": "1891-11-30",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Ataca a Cavia"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "La dinastía 30 de noviembre de 1891 - Barcelona - 1 - Ataca a Cavia.pdf"
+  ],
+  "pdf": "documentos/la-dinastia-1891-11-30.pdf",
+  "texto": "textos/la-dinastia-1891-11-30.txt",
+  "miniatura": "miniaturas/la-dinastia-1891-11-30.webp"
+ },
+ {
+  "id": "la-union-catolica-1891-11-30",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Unión Católica",
+  "ciudad": "Madrid",
+  "fecha": "1891-11-30",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Completos"
+  ],
+  "archivos": [
+   "La-Union-Catolica-30-11-1891.pdf"
+  ],
+  "pdf": "documentos/la-union-catolica-1891-11-30.pdf",
+  "texto": "textos/la-union-catolica-1891-11-30.txt",
+  "miniatura": "miniaturas/la-union-catolica-1891-11-30.webp"
+ },
+ {
+  "id": "el-comercio-de-manila-1891-12-01",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Comercio de Manila",
+  "ciudad": "Manila",
+  "fecha": "1891-12-01",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El comercio de Manila - 1 de diciembre de 1891 - 1.pdf"
+  ],
+  "pdf": "documentos/el-comercio-de-manila-1891-12-01.pdf",
+  "texto": "textos/el-comercio-de-manila-1891-12-01.txt",
+  "miniatura": "miniaturas/el-comercio-de-manila-1891-12-01.webp"
+ },
+ {
+  "id": "el-liberal-1891-12-01",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1891-12-01",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El liberal 1 de diciembre - 1.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1891-12-01.pdf",
+  "texto": "textos/el-liberal-1891-12-01.txt",
+  "miniatura": "miniaturas/el-liberal-1891-12-01.webp"
+ },
+ {
+  "id": "la-union-catolica-1891-12-02",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Unión Católica",
+  "ciudad": "Madrid",
+  "fecha": "1891-12-02",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Completos",
+   "Leídos"
+  ],
+  "archivos": [
+   "La-Union-Catolica-2-12-1891.pdf",
+   "La unión católica 2 de diciembre de 1891 - 2.pdf"
+  ],
+  "pdf": "documentos/la-union-catolica-1891-12-02.pdf",
+  "texto": "textos/la-union-catolica-1891-12-02.txt",
+  "miniatura": "miniaturas/la-union-catolica-1891-12-02.webp"
+ },
+ {
+  "id": "la-epoca-1891-12-02",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1891-12-02",
+  "numero": "14.100",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Completos"
+  ],
+  "archivos": [
+   "La-Epoca-Madrid-1849-2-12-1891-n-o-14-100.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1891-12-02.pdf",
+  "texto": "textos/la-epoca-1891-12-02.txt",
+  "miniatura": "miniaturas/la-epoca-1891-12-02.webp"
+ },
+ {
+  "id": "el-liberal-1891-12-03",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1891-12-03",
+  "numero": "",
+  "paginas": [
+   3
+  ],
+  "destacadas": [
+   3
+  ],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El liberal 3 de diciembre de 1891 - 3.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1891-12-03.pdf",
+  "texto": "textos/el-liberal-1891-12-03.txt",
+  "miniatura": "miniaturas/el-liberal-1891-12-03.webp"
+ },
+ {
+  "id": "la-epoca-1891-12-04",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1891-12-04",
+  "numero": "14.102",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Completos"
+  ],
+  "archivos": [
+   "La-Epoca-Madrid-1849-4-12-1891-n-o-14-102.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1891-12-04.pdf",
+  "texto": "textos/la-epoca-1891-12-04.txt",
+  "miniatura": "miniaturas/la-epoca-1891-12-04.webp"
+ },
+ {
+  "id": "el-motin-1891-12-05",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Motín",
+  "ciudad": "Madrid",
+  "fecha": "1891-12-05",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Satírico · Tangencial"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El motín 5 de diciembre de 1891 - 1 - Satírico - Tangencial.pdf"
+  ],
+  "pdf": "documentos/el-motin-1891-12-05.pdf",
+  "texto": "textos/el-motin-1891-12-05.txt",
+  "miniatura": "miniaturas/el-motin-1891-12-05.webp"
+ },
+ {
+  "id": "la-ilustracion-iberica-1891-12-05",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Ilustración Ibérica",
+  "ciudad": "Barcelona",
+  "fecha": "1891-12-05",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "La ilustración ibérica 5 de diciembre de 1891 - 2 - Barcelona.pdf"
+  ],
+  "pdf": "documentos/la-ilustracion-iberica-1891-12-05.pdf",
+  "texto": "textos/la-ilustracion-iberica-1891-12-05.txt",
+  "miniatura": "miniaturas/la-ilustracion-iberica-1891-12-05.webp"
+ },
+ {
+  "id": "el-siglo-futuro-1891-12-11",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Siglo Futuro",
+  "ciudad": "Madrid",
+  "fecha": "1891-12-11",
+  "numero": "",
+  "paginas": [
+   3
+  ],
+  "destacadas": [
+   3
+  ],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El siglo futuro 11 de diciembre de 1891 - 3.pdf"
+  ],
+  "pdf": "documentos/el-siglo-futuro-1891-12-11.pdf",
+  "texto": "textos/el-siglo-futuro-1891-12-11.txt",
+  "miniatura": "miniaturas/el-siglo-futuro-1891-12-11.webp"
+ },
+ {
+  "id": "la-ilustracion-hispano-americana-1891-12-13",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Ilustración Hispano-Americana",
+  "ciudad": "Barcelona",
+  "fecha": "1891-12-13",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2,
+   11
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Completos"
+  ],
+  "archivos": [
+   "La-Ilustracion-hispano-americana-13-12-1891.pdf"
+  ],
+  "pdf": "documentos/la-ilustracion-hispano-americana-1891-12-13.pdf",
+  "texto": "textos/la-ilustracion-hispano-americana-1891-12-13.txt",
+  "miniatura": "miniaturas/la-ilustracion-hispano-americana-1891-12-13.webp"
+ },
+ {
+  "id": "la-hormiga-de-oro-1891-12-15",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Hormiga de Oro",
+  "ciudad": "Barcelona",
+  "fecha": "1891-12-15",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "destacadas": [],
+  "menciones": [
+   3,
+   4,
+   9
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Completos"
+  ],
+  "archivos": [
+   "La-Hormiga-de-oro-15-12-1891.pdf"
+  ],
+  "pdf": "documentos/la-hormiga-de-oro-1891-12-15.pdf",
+  "texto": "textos/la-hormiga-de-oro-1891-12-15.txt",
+  "miniatura": "miniaturas/la-hormiga-de-oro-1891-12-15.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1891-12-29",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1891-12-29",
+  "numero": "",
+  "paginas": [
+   3
+  ],
+  "destacadas": [
+   3
+  ],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": false,
+  "notas": [
+   "Habla de la aprobación del presupuesto"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "La correspondencia de España 29 de diciembre de 1891 - 3 - Habla de la aprobación del presupuesto.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1891-12-29.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1891-12-29.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1891-12-29.webp"
+ },
+ {
+  "id": "la-union-catolica-1892-01-14",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Unión Católica",
+  "ciudad": "Madrid",
+  "fecha": "1892-01-14",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Tangencial"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "La unión católica 14 de enero de 1892 - 1 - Tangencial.pdf"
+  ],
+  "pdf": "documentos/la-union-catolica-1892-01-14.pdf",
+  "texto": "textos/la-union-catolica-1892-01-14.txt",
+  "miniatura": "miniaturas/la-union-catolica-1892-01-14.webp"
+ },
+ {
+  "id": "el-correo-militar-1892-01-29",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Correo Militar",
+  "ciudad": "Madrid",
+  "fecha": "1892-01-29",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El Correo Militar 29 de enero 1892 - 1.pdf"
+  ],
+  "pdf": "documentos/el-correo-militar-1892-01-29.pdf",
+  "texto": "textos/el-correo-militar-1892-01-29.txt",
+  "miniatura": "miniaturas/el-correo-militar-1892-01-29.webp"
+ },
+ {
+  "id": "la-union-catolica-1892-02-24",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Unión Católica",
+  "ciudad": "Madrid",
+  "fecha": "1892-02-24",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [
+   "Tangencial"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "La unión católica 24 de febrero de 1892 - 2 - Tangencial.pdf"
+  ],
+  "pdf": "documentos/la-union-catolica-1892-02-24.pdf",
+  "texto": "textos/la-union-catolica-1892-02-24.txt",
+  "miniatura": "miniaturas/la-union-catolica-1892-02-24.webp"
+ },
+ {
+  "id": "la-epoca-1892-03-26",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1892-03-26",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Refiere a otro artículo similar en El noticiero universal"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "La época 26 de marzo de 1892 - 1 - Refiere a otro artículo similar en El noticiero universal.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1892-03-26.pdf",
+  "texto": "textos/la-epoca-1892-03-26.txt",
+  "miniatura": "miniaturas/la-epoca-1892-03-26.webp"
  },
  {
   "id": "el-correo-militar-1901-01-31",
@@ -571,6 +3565,7 @@
    2
   ],
   "menciones": [
+   1,
    2
   ],
   "miniatura_pagina": 1,
@@ -707,7 +3702,8 @@
   ],
   "menciones": [
    1,
-   2
+   2,
+   3
   ],
   "miniatura_pagina": 1,
   "completo": true,
@@ -1198,7 +4194,9 @@
   "destacadas": [
    1
   ],
-  "menciones": [],
+  "menciones": [
+   1
+  ],
   "miniatura_pagina": 1,
   "completo": false,
   "notas": [],
@@ -1303,6 +4301,7 @@
    1,
    2,
    3,
+   4,
    5
   ],
   "miniatura_pagina": 1,
@@ -1601,6 +4600,7 @@
    3
   ],
   "menciones": [
+   1,
    2,
    3
   ],
@@ -1819,7 +4819,9 @@
    2
   ],
   "menciones": [
-   2
+   1,
+   2,
+   3
   ],
   "miniatura_pagina": 1,
   "completo": true,
@@ -2131,9 +5133,10 @@
   ],
   "destacadas": [],
   "menciones": [
+   1,
    2
   ],
-  "miniatura_pagina": 2,
+  "miniatura_pagina": 1,
   "completo": true,
   "notas": [],
   "grupo": [
@@ -2162,6 +5165,7 @@
   "destacadas": [],
   "menciones": [
    1,
+   2,
    3
   ],
   "miniatura_pagina": 1,
@@ -2193,7 +5197,8 @@
   "destacadas": [],
   "menciones": [
    1,
-   2
+   2,
+   3
   ],
   "miniatura_pagina": 1,
   "completo": true,
@@ -2223,9 +5228,11 @@
   ],
   "destacadas": [],
   "menciones": [
-   2
+   1,
+   2,
+   3
   ],
-  "miniatura_pagina": 2,
+  "miniatura_pagina": 1,
   "completo": true,
   "notas": [],
   "grupo": [
@@ -2237,6 +5244,2248 @@
   "pdf": "documentos/el-pais-1901-02-10.pdf",
   "texto": "textos/el-pais-1901-02-10.txt",
   "miniatura": "miniaturas/el-pais-1901-02-10.webp"
+ },
+ {
+  "id": "gedeon-1902-03-28",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "Gedeón",
+  "ciudad": "Madrid",
+  "fecha": "1902-03-28",
+  "numero": "",
+  "paginas": [
+   2,
+   3,
+   6
+  ],
+  "destacadas": [
+   2,
+   3,
+   6
+  ],
+  "menciones": [
+   2,
+   3,
+   6
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "Gedeón - 28 de marzo de 1902 - 2.pdf",
+   "Gedeón - 28 de marzo de 1902 - 3.pdf",
+   "Gedeón - 28 de marzo de 1902 - 6.pdf"
+  ],
+  "pdf": "documentos/gedeon-1902-03-28.pdf",
+  "texto": "textos/gedeon-1902-03-28.txt",
+  "miniatura": "miniaturas/gedeon-1902-03-28.webp"
+ },
+ {
+  "id": "el-globo-1902-05-25",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-25",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El globo - 25 de mayo de 1902 - 2.pdf"
+  ],
+  "pdf": "documentos/el-globo-1902-05-25.pdf",
+  "texto": "textos/el-globo-1902-05-25.txt",
+  "miniatura": "miniaturas/el-globo-1902-05-25.webp"
+ },
+ {
+  "id": "el-imparcial-1902-05-25",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-25",
+  "numero": "",
+  "paginas": [
+   1,
+   3
+  ],
+  "destacadas": [
+   1,
+   3
+  ],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Artículo de Cavia"
+  ],
+  "grupo": [],
+  "archivos": [
+   "El Imparcial - 25 de mayo de 1902 - 1.pdf",
+   "El Imparcial - 25 de mayo de 1902 - 3 - Artículo de Cavia.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1902-05-25.pdf",
+  "texto": "textos/el-imparcial-1902-05-25.txt",
+  "miniatura": "miniaturas/el-imparcial-1902-05-25.webp"
+ },
+ {
+  "id": "el-liberal-1902-05-25",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-25",
+  "numero": "",
+  "paginas": [
+   1,
+   3
+  ],
+  "destacadas": [
+   1,
+   3
+  ],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Crónica de José Nogales"
+  ],
+  "grupo": [],
+  "archivos": [
+   "El liberal - 25 de mayo de 1902 - 1.pdf",
+   "El liberal - 25 de mayo de 1902 - 3 - Crónica de José Nogales.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1902-05-25.pdf",
+  "texto": "textos/el-liberal-1902-05-25.txt",
+  "miniatura": "miniaturas/el-liberal-1902-05-25.webp"
+ },
+ {
+  "id": "el-pais-1902-05-25",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-25",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El país - 25 de mayo de 1902 - 1.pdf",
+   "El país - 25 de mayo de 1902 - 2.pdf"
+  ],
+  "pdf": "documentos/el-pais-1902-05-25.pdf",
+  "texto": "textos/el-pais-1902-05-25.txt",
+  "miniatura": "miniaturas/el-pais-1902-05-25.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1902-05-25",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-25",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El Heraldo de Madrid - 25 de mayo de 1902 - 1.pdf",
+   "El Heraldo de Madrid - 25 de mayo de 1902 - 2.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1902-05-25.pdf",
+  "texto": "textos/heraldo-de-madrid-1902-05-25.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1902-05-25.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1902-05-25",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-25",
+  "numero": "",
+  "paginas": [
+   1,
+   3,
+   4
+  ],
+  "destacadas": [
+   1,
+   3,
+   4
+  ],
+  "menciones": [
+   1,
+   3,
+   4
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Biografía",
+   "Ilustraciones y un romance",
+   "Muchísimo detalle"
+  ],
+  "grupo": [],
+  "archivos": [
+   "La correspondencia de España - 25 de mayo de 1902 - 1 - Muchísimo detalle.pdf",
+   "La correspondencia de España - 25 de mayo de 1902 - 3 - Biografía.pdf",
+   "La correspondencia de España - 25 de mayo de 1902 - 4- Ilustraciones y un romance.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1902-05-25.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1902-05-25.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1902-05-25.webp"
+ },
+ {
+  "id": "la-epoca-1902-05-25",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-25",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Crónica COMPLETA"
+  ],
+  "grupo": [],
+  "archivos": [
+   "La Época - 25 de mayo de 1902 - Crónica COMPLETA.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1902-05-25.pdf",
+  "texto": "textos/la-epoca-1902-05-25.txt",
+  "miniatura": "miniaturas/la-epoca-1902-05-25.webp"
+ },
+ {
+  "id": "las-noticias-1902-05-25",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "Las Noticias",
+  "ciudad": "Barcelona",
+  "fecha": "1902-05-25",
+  "numero": "",
+  "paginas": [
+   3
+  ],
+  "destacadas": [
+   3
+  ],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "Las noticias - Diario de Barcelona - 25 de mayo 1902 - 3.pdf"
+  ],
+  "pdf": "documentos/las-noticias-1902-05-25.pdf",
+  "texto": "textos/las-noticias-1902-05-25.txt",
+  "miniatura": "miniaturas/las-noticias-1902-05-25.webp"
+ },
+ {
+  "id": "el-correo-espanol-1902-05-26",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Correo Español",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-26",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El correo español - 26 de mayo de 1902 - 2.pdf"
+  ],
+  "pdf": "documentos/el-correo-espanol-1902-05-26.pdf",
+  "texto": "textos/el-correo-espanol-1902-05-26.txt",
+  "miniatura": "miniaturas/el-correo-espanol-1902-05-26.webp"
+ },
+ {
+  "id": "el-globo-1902-05-26",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-26",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El globo - 26 de mayo de 1902 - 1.pdf"
+  ],
+  "pdf": "documentos/el-globo-1902-05-26.pdf",
+  "texto": "textos/el-globo-1902-05-26.txt",
+  "miniatura": "miniaturas/el-globo-1902-05-26.webp"
+ },
+ {
+  "id": "el-imparcial-1902-05-26",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-26",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Importante"
+  ],
+  "grupo": [],
+  "archivos": [
+   "El imparcial - 26 de mayo de 1902 - 1 - Importante.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1902-05-26.pdf",
+  "texto": "textos/el-imparcial-1902-05-26.txt",
+  "miniatura": "miniaturas/el-imparcial-1902-05-26.webp"
+ },
+ {
+  "id": "el-liberal-1902-05-26",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-26",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El liberal - 26 de mayo de 1902 - 1.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1902-05-26.pdf",
+  "texto": "textos/el-liberal-1902-05-26.txt",
+  "miniatura": "miniaturas/el-liberal-1902-05-26.webp"
+ },
+ {
+  "id": "el-pais-1902-05-26",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-26",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El país - 26 de mayo de 1902 - 1.pdf"
+  ],
+  "pdf": "documentos/el-pais-1902-05-26.pdf",
+  "texto": "textos/el-pais-1902-05-26.txt",
+  "miniatura": "miniaturas/el-pais-1902-05-26.webp"
+ },
+ {
+  "id": "el-siglo-futuro-1902-05-26",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Siglo Futuro",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-26",
+  "numero": "",
+  "paginas": [
+   2,
+   3
+  ],
+  "destacadas": [
+   2,
+   3
+  ],
+  "menciones": [
+   2,
+   3
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El siglo futuro - 26 de mayo de 1902 - 2.pdf",
+   "El siglo futuro - 26 de mayo de 1902 - 3.pdf"
+  ],
+  "pdf": "documentos/el-siglo-futuro-1902-05-26.pdf",
+  "texto": "textos/el-siglo-futuro-1902-05-26.txt",
+  "miniatura": "miniaturas/el-siglo-futuro-1902-05-26.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1902-05-26",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-26",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "Heraldo de Madrid - 26 de mayo de 1902 - 2.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1902-05-26.pdf",
+  "texto": "textos/heraldo-de-madrid-1902-05-26.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1902-05-26.webp"
+ },
+ {
+  "id": "la-correspondencia-militar-1902-05-26",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "La Correspondencia Militar",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-26",
+  "numero": "",
+  "paginas": [
+   2,
+   3
+  ],
+  "destacadas": [
+   2,
+   3
+  ],
+  "menciones": [
+   2,
+   3
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La correspondencia militar - 26 de mayo de 1902 - 2.pdf",
+   "La correspondencia militar - 26 de mayo de 1902 - 3.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-militar-1902-05-26.pdf",
+  "texto": "textos/la-correspondencia-militar-1902-05-26.txt",
+  "miniatura": "miniaturas/la-correspondencia-militar-1902-05-26.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1902-05-26",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-26",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La correspondencia de España - 26 de mayo de 1902 - 1.pdf",
+   "La correspondencia de España - 26 de mayo de 1902 - 2.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1902-05-26.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1902-05-26.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1902-05-26.webp"
+ },
+ {
+  "id": "la-dinastia-1902-05-26",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "La Dinastía",
+  "ciudad": "Barcelona",
+  "fecha": "1902-05-26",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La dinastía de Barcelona - 26 de mayo de 1902 - 1.pdf"
+  ],
+  "pdf": "documentos/la-dinastia-1902-05-26.pdf",
+  "texto": "textos/la-dinastia-1902-05-26.txt",
+  "miniatura": "miniaturas/la-dinastia-1902-05-26.webp"
+ },
+ {
+  "id": "la-epoca-1902-05-26",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-26",
+  "numero": "",
+  "paginas": [
+   3
+  ],
+  "destacadas": [
+   3
+  ],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La época - 26 de mayo de 1902 - 3.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1902-05-26.pdf",
+  "texto": "textos/la-epoca-1902-05-26.txt",
+  "miniatura": "miniaturas/la-epoca-1902-05-26.webp"
+ },
+ {
+  "id": "el-correo-espanol-1902-05-27",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Correo Español",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-27",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El correo español - 27 de mayo de 1902 - 2.pdf"
+  ],
+  "pdf": "documentos/el-correo-espanol-1902-05-27.pdf",
+  "texto": "textos/el-correo-espanol-1902-05-27.txt",
+  "miniatura": "miniaturas/el-correo-espanol-1902-05-27.webp"
+ },
+ {
+  "id": "el-dia-1902-05-27",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Día",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-27",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El día - 27 de mayo de 1902 - 1.pdf"
+  ],
+  "pdf": "documentos/el-dia-1902-05-27.pdf",
+  "texto": "textos/el-dia-1902-05-27.txt",
+  "miniatura": "miniaturas/el-dia-1902-05-27.webp"
+ },
+ {
+  "id": "el-globo-1902-05-27",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-27",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El globo - 27 de mayo de 1902 - 2.pdf"
+  ],
+  "pdf": "documentos/el-globo-1902-05-27.pdf",
+  "texto": "textos/el-globo-1902-05-27.txt",
+  "miniatura": "miniaturas/el-globo-1902-05-27.webp"
+ },
+ {
+  "id": "el-imparcial-1902-05-27",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-27",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El imparcial 27 de mayo de 1902 - 1.pdf",
+   "El imparcial 27 de mayo de 1902 - 2.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1902-05-27.pdf",
+  "texto": "textos/el-imparcial-1902-05-27.txt",
+  "miniatura": "miniaturas/el-imparcial-1902-05-27.webp"
+ },
+ {
+  "id": "el-liberal-1902-05-27",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-27",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El liberal - 27 de mayo de 1902 - 1.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1902-05-27.pdf",
+  "texto": "textos/el-liberal-1902-05-27.txt",
+  "miniatura": "miniaturas/el-liberal-1902-05-27.webp"
+ },
+ {
+  "id": "el-pais-1902-05-27",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-27",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El país - 27 de mayo de 1902 - 1.pdf"
+  ],
+  "pdf": "documentos/el-pais-1902-05-27.pdf",
+  "texto": "textos/el-pais-1902-05-27.txt",
+  "miniatura": "miniaturas/el-pais-1902-05-27.webp"
+ },
+ {
+  "id": "la-correspondencia-militar-1902-05-27",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "La Correspondencia Militar",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-27",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La correspondencia militar - 27 de mayo de 1902 - 2.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-militar-1902-05-27.pdf",
+  "texto": "textos/la-correspondencia-militar-1902-05-27.txt",
+  "miniatura": "miniaturas/la-correspondencia-militar-1902-05-27.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1902-05-27",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-27",
+  "numero": "",
+  "paginas": [
+   3
+  ],
+  "destacadas": [
+   3
+  ],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La correspondencia de España - 27 de mayo de 1902 - 3.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1902-05-27.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1902-05-27.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1902-05-27.webp"
+ },
+ {
+  "id": "la-epoca-1902-05-27",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-27",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Discurso de Francisco Silvela leído en el Ateneo"
+  ],
+  "grupo": [],
+  "archivos": [
+   "La época - 27 de mayo de 1902 - 1 - Discurso de Francisco Silvela leído en el Ateneo.pdf",
+   "La época - 27 de mayo de 1902 - 2 - Discurso de Francisco Silvela leído en el Ateneo.pdf",
+   "La época - 27 de mayo de 1902 - 2.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1902-05-27.pdf",
+  "texto": "textos/la-epoca-1902-05-27.txt",
+  "miniatura": "miniaturas/la-epoca-1902-05-27.webp"
+ },
+ {
+  "id": "el-globo-1902-05-28",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-28",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "El globo - 28 de mayo de 1902 - 1.pdf"
+  ],
+  "pdf": "documentos/el-globo-1902-05-28.pdf",
+  "texto": "textos/el-globo-1902-05-28.txt",
+  "miniatura": "miniaturas/el-globo-1902-05-28.webp"
+ },
+ {
+  "id": "nuevo-mundo-1902-05-28",
+  "tema": "El traslado del cadáver de Larra",
+  "cabecera": "Nuevo Mundo",
+  "ciudad": "Madrid",
+  "fecha": "1902-05-28",
+  "numero": "",
+  "paginas": [
+   438,
+   438
+  ],
+  "destacadas": [
+   438
+  ],
+  "menciones": [
+   438,
+   438
+  ],
+  "miniatura_pagina": 438,
+  "completo": false,
+  "notas": [
+   "Núm · 2",
+   "Núm · 3"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Nuevo Mundo - 28 de mayo de 1902 - Núm. 438 - 2.pdf",
+   "Nuevo Mundo - 28 de mayo de 1902 - Núm. 438 - 3.pdf"
+  ],
+  "pdf": "documentos/nuevo-mundo-1902-05-28.pdf",
+  "texto": "textos/nuevo-mundo-1902-05-28.txt",
+  "miniatura": "miniaturas/nuevo-mundo-1902-05-28.webp"
+ },
+ {
+  "id": "prometeo-1909-03",
+  "tema": "El centenario de Larra",
+  "cabecera": "Prometeo",
+  "ciudad": "Madrid",
+  "fecha": "1909-03",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104
+  ],
+  "destacadas": [],
+  "menciones": [
+   29,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   80,
+   81,
+   82
+  ],
+  "miniatura_pagina": 29,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "Prometeo - Marzo 1909.pdf"
+  ],
+  "pdf": "documentos/prometeo-1909-03.pdf",
+  "texto": "textos/prometeo-1909-03.txt",
+  "miniatura": "miniaturas/prometeo-1909-03.webp"
+ },
+ {
+  "id": "union-ibero-americana-1909-03",
+  "tema": "El centenario de Larra",
+  "cabecera": "Unión Ibero-Americana",
+  "ciudad": "Madrid",
+  "fecha": "1909-03",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X Union-Ibero-Americana-3-1909.pdf"
+  ],
+  "pdf": "documentos/union-ibero-americana-1909-03.pdf",
+  "texto": "textos/union-ibero-americana-1909-03.txt",
+  "miniatura": "miniaturas/union-ibero-americana-1909-03.webp"
+ },
+ {
+  "id": "el-correo-espanol-1909-03-23",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Correo Español",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-23",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El correo español - 23 de marzo de 1909.pdf"
+  ],
+  "pdf": "documentos/el-correo-espanol-1909-03-23.pdf",
+  "texto": "textos/el-correo-espanol-1909-03-23.txt",
+  "miniatura": "miniaturas/el-correo-espanol-1909-03-23.webp"
+ },
+ {
+  "id": "el-liberal-1909-03-23",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-23",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [],
+  "menciones": [
+   3,
+   5
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El Liberal - 23 de marzo de 1909.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1909-03-23.pdf",
+  "texto": "textos/el-liberal-1909-03-23.txt",
+  "miniatura": "miniaturas/el-liberal-1909-03-23.webp"
+ },
+ {
+  "id": "el-mundo-1909-03-23",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Mundo",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-23",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   3
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El Mundo - 23 de marzo de 1909.pdf"
+  ],
+  "pdf": "documentos/el-mundo-1909-03-23.pdf",
+  "texto": "textos/el-mundo-1909-03-23.txt",
+  "miniatura": "miniaturas/el-mundo-1909-03-23.webp"
+ },
+ {
+  "id": "espana-nueva-1909-03-23",
+  "tema": "El centenario de Larra",
+  "cabecera": "España Nueva",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-23",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X España nueva - 23 de marzo de 1909.pdf"
+  ],
+  "pdf": "documentos/espana-nueva-1909-03-23.pdf",
+  "texto": "textos/espana-nueva-1909-03-23.txt",
+  "miniatura": "miniaturas/espana-nueva-1909-03-23.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1909-03-23",
+  "tema": "El centenario de Larra",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-23",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   4
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X Heraldo de Madrid - 23 de marzo de 1909.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1909-03-23.pdf",
+  "texto": "textos/heraldo-de-madrid-1909-03-23.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1909-03-23.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1909-03-23",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-23",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X La Correspondencia de España - 23 de marzo de 1909.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1909-03-23.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1909-03-23.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1909-03-23.webp"
+ },
+ {
+  "id": "la-epoca-1909-03-23",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-23",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X La Época - 23 de marzo de 1909.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1909-03-23.pdf",
+  "texto": "textos/la-epoca-1909-03-23.txt",
+  "miniatura": "miniaturas/la-epoca-1909-03-23.webp"
+ },
+ {
+  "id": "el-globo-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "11.691",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Globo-Madrid-1875-24-3-1909-n-o-11-691.pdf"
+  ],
+  "pdf": "documentos/el-globo-1909-03-24.pdf",
+  "texto": "textos/el-globo-1909-03-24.txt",
+  "miniatura": "miniaturas/el-globo-1909-03-24.webp"
+ },
+ {
+  "id": "el-imparcial-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   3,
+   5
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Imparcial-Madrid-1867-24-3-1909.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1909-03-24.pdf",
+  "texto": "textos/el-imparcial-1909-03-24.txt",
+  "miniatura": "miniaturas/el-imparcial-1909-03-24.webp"
+ },
+ {
+  "id": "el-liberal-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   4
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Liberal-Madrid-1879-24-3-1909.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1909-03-24.pdf",
+  "texto": "textos/el-liberal-1909-03-24.txt",
+  "miniatura": "miniaturas/el-liberal-1909-03-24.webp"
+ },
+ {
+  "id": "el-mundo-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Mundo",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Mundo-Madrid-1907-24-3-1909.pdf"
+  ],
+  "pdf": "documentos/el-mundo-1909-03-24.pdf",
+  "texto": "textos/el-mundo-1909-03-24.txt",
+  "miniatura": "miniaturas/el-mundo-1909-03-24.webp"
+ },
+ {
+  "id": "el-pais-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [],
+  "menciones": [
+   3,
+   4
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Pais-Madrid-1887-24-3-1909.pdf"
+  ],
+  "pdf": "documentos/el-pais-1909-03-24.pdf",
+  "texto": "textos/el-pais-1909-03-24.txt",
+  "miniatura": "miniaturas/el-pais-1909-03-24.webp"
+ },
+ {
+  "id": "el-siglo-futuro-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Siglo Futuro",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [
+   "No dice nada, creo"
+  ],
+  "grupo": [],
+  "archivos": [
+   "X El Siglo futuro - 24 de marzo de 1909 - No dice nada, creo.pdf"
+  ],
+  "pdf": "documentos/el-siglo-futuro-1909-03-24.pdf",
+  "texto": "textos/el-siglo-futuro-1909-03-24.txt",
+  "miniatura": "miniaturas/el-siglo-futuro-1909-03-24.webp"
+ },
+ {
+  "id": "el-universo-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Universo",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Universo-Madrid-24-3-1909.pdf"
+  ],
+  "pdf": "documentos/el-universo-1909-03-24.pdf",
+  "texto": "textos/el-universo-1909-03-24.txt",
+  "miniatura": "miniaturas/el-universo-1909-03-24.webp"
+ },
+ {
+  "id": "espana-nueva-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "España Nueva",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   4
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X Espana-nueva-Madrid-1906-24-3-1909.pdf"
+  ],
+  "pdf": "documentos/espana-nueva-1909-03-24.pdf",
+  "texto": "textos/espana-nueva-1909-03-24.txt",
+  "miniatura": "miniaturas/espana-nueva-1909-03-24.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2,
+   4
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Heraldo-de-Madrid-24-3-1909.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1909-03-24.pdf",
+  "texto": "textos/heraldo-de-madrid-1909-03-24.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1909-03-24.webp"
+ },
+ {
+  "id": "la-correspondencia-militar-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Correspondencia Militar",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "9.536",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X La-Correspondencia-militar-24-3-1909-n-o-9-536.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-militar-1909-03-24.pdf",
+  "texto": "textos/la-correspondencia-militar-1909-03-24.txt",
+  "miniatura": "miniaturas/la-correspondencia-militar-1909-03-24.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "",
+  "paginas": [
+   5
+  ],
+  "destacadas": [
+   5
+  ],
+  "menciones": [
+   5
+  ],
+  "miniatura_pagina": 5,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X La correspondencia de España - 24 de marzo de 1909 - 5.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1909-03-24.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1909-03-24.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1909-03-24.webp"
+ },
+ {
+  "id": "la-prensa-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Prensa",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X La-Prensa-Madrid-1907-24-3-1909.pdf"
+  ],
+  "pdf": "documentos/la-prensa-1909-03-24.pdf",
+  "texto": "textos/la-prensa-1909-03-24.txt",
+  "miniatura": "miniaturas/la-prensa-1909-03-24.webp"
+ },
+ {
+  "id": "la-epoca-1909-03-24",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-24",
+  "numero": "20.981",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [
+   "Tiene crónica de Zeda"
+  ],
+  "grupo": [],
+  "archivos": [
+   "X La-Epoca-Madrid-1849-24-3-1909-n-o-20-981 - Tiene crónica de Zeda.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1909-03-24.pdf",
+  "texto": "textos/la-epoca-1909-03-24.txt",
+  "miniatura": "miniaturas/la-epoca-1909-03-24.webp"
+ },
+ {
+  "id": "el-globo-1909-03-25",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-25",
+  "numero": "11.692",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Globo-Madrid-1875-25-3-1909-n-o-11-692.pdf"
+  ],
+  "pdf": "documentos/el-globo-1909-03-25.pdf",
+  "texto": "textos/el-globo-1909-03-25.txt",
+  "miniatura": "miniaturas/el-globo-1909-03-25.webp"
+ },
+ {
+  "id": "el-imparcial-1909-03-25",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-25",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [],
+  "menciones": [
+   3,
+   4
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Imparcial-Madrid-1867-25-3-1909.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1909-03-25.pdf",
+  "texto": "textos/el-imparcial-1909-03-25.txt",
+  "miniatura": "miniaturas/el-imparcial-1909-03-25.webp"
+ },
+ {
+  "id": "el-liberal-1909-03-25",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-25",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Liberal-Madrid-1879-25-3-1909.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1909-03-25.pdf",
+  "texto": "textos/el-liberal-1909-03-25.txt",
+  "miniatura": "miniaturas/el-liberal-1909-03-25.webp"
+ },
+ {
+  "id": "el-pais-1909-03-25",
+  "tema": "El centenario de Larra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-25",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Pais-Madrid-1887-25-3-1909.pdf"
+  ],
+  "pdf": "documentos/el-pais-1909-03-25.pdf",
+  "texto": "textos/el-pais-1909-03-25.txt",
+  "miniatura": "miniaturas/el-pais-1909-03-25.webp"
+ },
+ {
+  "id": "el-universo-1909-03-25",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Universo",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-25",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Universo-Madrid-25-3-1909.pdf"
+  ],
+  "pdf": "documentos/el-universo-1909-03-25.pdf",
+  "texto": "textos/el-universo-1909-03-25.txt",
+  "miniatura": "miniaturas/el-universo-1909-03-25.webp"
+ },
+ {
+  "id": "espana-nueva-1909-03-25",
+  "tema": "El centenario de Larra",
+  "cabecera": "España Nueva",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-25",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X Espana-nueva-Madrid-1906-25-3-1909.pdf"
+  ],
+  "pdf": "documentos/espana-nueva-1909-03-25.pdf",
+  "texto": "textos/espana-nueva-1909-03-25.txt",
+  "miniatura": "miniaturas/espana-nueva-1909-03-25.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1909-03-25",
+  "tema": "El centenario de Larra",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-25",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [],
+  "menciones": [
+   3,
+   5
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Heraldo-de-Madrid-25-3-1909.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1909-03-25.pdf",
+  "texto": "textos/heraldo-de-madrid-1909-03-25.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1909-03-25.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1909-03-25",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-25",
+  "numero": "18.670",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "destacadas": [],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X La-Correspondencia-de-Espana-25-3-1909-n-o-18-670.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1909-03-25.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1909-03-25.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1909-03-25.webp"
+ },
+ {
+  "id": "la-prensa-1909-03-25",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Prensa",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-25",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X La-Prensa-Madrid-1907-25-3-1909.pdf"
+  ],
+  "pdf": "documentos/la-prensa-1909-03-25.pdf",
+  "texto": "textos/la-prensa-1909-03-25.txt",
+  "miniatura": "miniaturas/la-prensa-1909-03-25.webp"
+ },
+ {
+  "id": "la-publicidad-1909-03-25",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Publicidad",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-25",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X La-Publicidad-Madrid-1883-25-3-1909.pdf"
+  ],
+  "pdf": "documentos/la-publicidad-1909-03-25.pdf",
+  "texto": "textos/la-publicidad-1909-03-25.txt",
+  "miniatura": "miniaturas/la-publicidad-1909-03-25.webp"
+ },
+ {
+  "id": "nuevo-mundo-1909-03-25",
+  "tema": "El centenario de Larra",
+  "cabecera": "Nuevo Mundo",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-25",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36
+  ],
+  "destacadas": [],
+  "menciones": [
+   7,
+   9,
+   15,
+   17,
+   24,
+   33,
+   36
+  ],
+  "miniatura_pagina": 7,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "Nuevo-mundo-Madrid-25-3-1909.pdf"
+  ],
+  "pdf": "documentos/nuevo-mundo-1909-03-25.pdf",
+  "texto": "textos/nuevo-mundo-1909-03-25.txt",
+  "miniatura": "miniaturas/nuevo-mundo-1909-03-25.webp"
+ },
+ {
+  "id": "el-dia-1909-03-26",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Día",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-26",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   3
+  ],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El Día de Madrid - 26 de marzo de 1909 - 3.pdf",
+   "X El-Dia-de-Madrid-26-3-1909.pdf"
+  ],
+  "pdf": "documentos/el-dia-1909-03-26.pdf",
+  "texto": "textos/el-dia-1909-03-26.txt",
+  "miniatura": "miniaturas/el-dia-1909-03-26.webp"
+ },
+ {
+  "id": "el-imparcial-1909-03-26",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-26",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [
+   "No habla de Larra, pero sí de la muerte de Chapí"
+  ],
+  "grupo": [],
+  "archivos": [
+   "X El-Imparcial-Madrid-1867-26-3-1909 No habla de Larra, pero sí de la muerte de Chapí.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1909-03-26.pdf",
+  "texto": "textos/el-imparcial-1909-03-26.txt",
+  "miniatura": "miniaturas/el-imparcial-1909-03-26.webp"
+ },
+ {
+  "id": "el-siglo-futuro-1909-03-26",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Siglo Futuro",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-26",
+  "numero": "498",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Siglo-futuro-26-3-1909-n-o-498.pdf"
+  ],
+  "pdf": "documentos/el-siglo-futuro-1909-03-26.pdf",
+  "texto": "textos/el-siglo-futuro-1909-03-26.txt",
+  "miniatura": "miniaturas/el-siglo-futuro-1909-03-26.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1909-03-26",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-26",
+  "numero": "18.671",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "destacadas": [],
+  "menciones": [
+   3,
+   6
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X La-Correspondencia-de-Espana-26-3-1909-n-o-18-671.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1909-03-26.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1909-03-26.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1909-03-26.webp"
+ },
+ {
+  "id": "la-epoca-1909-03-26",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-26",
+  "numero": "20.983",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [],
+  "menciones": [
+   5
+  ],
+  "miniatura_pagina": 5,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X La-Epoca-Madrid-1849-26-3-1909-n-o-20-983.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1909-03-26.pdf",
+  "texto": "textos/la-epoca-1909-03-26.txt",
+  "miniatura": "miniaturas/la-epoca-1909-03-26.webp"
+ },
+ {
+  "id": "el-globo-1909-03-27",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-27",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [
+   "Anuncia veladas diferentes"
+  ],
+  "grupo": [],
+  "archivos": [
+   "X El Globo - 27 de marzo de 1909 - 2 - Anuncia veladas diferentes.pdf"
+  ],
+  "pdf": "documentos/el-globo-1909-03-27.pdf",
+  "texto": "textos/el-globo-1909-03-27.txt",
+  "miniatura": "miniaturas/el-globo-1909-03-27.webp"
+ },
+ {
+  "id": "el-imparcial-1909-03-27",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-27",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   3
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El-Imparcial-Madrid-1867-27-3-1909.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1909-03-27.pdf",
+  "texto": "textos/el-imparcial-1909-03-27.txt",
+  "miniatura": "miniaturas/el-imparcial-1909-03-27.webp"
  },
  {
   "id": "la-lectura-dominical-1909-03-27",
@@ -2268,5 +7517,567 @@
   "pdf": "documentos/la-lectura-dominical-1909-03-27.pdf",
   "texto": "textos/la-lectura-dominical-1909-03-27.txt",
   "miniatura": "miniaturas/la-lectura-dominical-1909-03-27.webp"
+ },
+ {
+  "id": "la-lectura-dominical-1909-03-27-el-centenario-de-larra",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Lectura Dominical",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-27",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "destacadas": [],
+  "menciones": [
+   10
+  ],
+  "miniatura_pagina": 10,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X La-Lectura-dominical-27-3-1909.pdf"
+  ],
+  "pdf": "documentos/la-lectura-dominical-1909-03-27-el-centenario-de-larra.pdf",
+  "texto": "textos/la-lectura-dominical-1909-03-27-el-centenario-de-larra.txt",
+  "miniatura": "miniaturas/la-lectura-dominical-1909-03-27-el-centenario-de-larra.webp"
+ },
+ {
+  "id": "el-imparcial-1909-03-28",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-28",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [
+   "Sobre la velada"
+  ],
+  "grupo": [],
+  "archivos": [
+   "X El Imparcial - 28 de marzo de 1909 - 2 - Sobre la velada.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1909-03-28.pdf",
+  "texto": "textos/el-imparcial-1909-03-28.txt",
+  "miniatura": "miniaturas/el-imparcial-1909-03-28.webp"
+ },
+ {
+  "id": "el-liberal-1909-03-28",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-28",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [
+   "Sobre la velada"
+  ],
+  "grupo": [],
+  "archivos": [
+   "X El Liberal - 28 de marzo de 1909 - 2 - Sobre la velada.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1909-03-28.pdf",
+  "texto": "textos/el-liberal-1909-03-28.txt",
+  "miniatura": "miniaturas/el-liberal-1909-03-28.webp"
+ },
+ {
+  "id": "el-pais-1909-03-28",
+  "tema": "El centenario de Larra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-28",
+  "numero": "",
+  "paginas": [
+   4
+  ],
+  "destacadas": [
+   4
+  ],
+  "menciones": [
+   4
+  ],
+  "miniatura_pagina": 4,
+  "completo": false,
+  "notas": [
+   "Sobre la velada"
+  ],
+  "grupo": [],
+  "archivos": [
+   "X El País - 28 de marzo de 1909 - 4 - Sobre la velada.pdf"
+  ],
+  "pdf": "documentos/el-pais-1909-03-28.pdf",
+  "texto": "textos/el-pais-1909-03-28.txt",
+  "miniatura": "miniaturas/el-pais-1909-03-28.webp"
+ },
+ {
+  "id": "gedeon-1909-03-28",
+  "tema": "El centenario de Larra",
+  "cabecera": "Gedeón",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-28",
+  "numero": "",
+  "paginas": [
+   1,
+   15
+  ],
+  "destacadas": [
+   15
+  ],
+  "menciones": [
+   1,
+   15
+  ],
+  "miniatura_pagina": 15,
+  "completo": false,
+  "notas": [
+   "Ilustración Larra y Esprocenda"
+  ],
+  "grupo": [],
+  "archivos": [
+   "Gedeón - 28 de marzo de 1909 - 15.pdf",
+   "Gedeón - 28 de marzo de 1909 - Ilustración Larra y Esprocenda.pdf"
+  ],
+  "pdf": "documentos/gedeon-1909-03-28.pdf",
+  "texto": "textos/gedeon-1909-03-28.txt",
+  "miniatura": "miniaturas/gedeon-1909-03-28.webp"
+ },
+ {
+  "id": "el-dia-1909-03-29",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Día",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-29",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Jugoso"
+  ],
+  "grupo": [],
+  "archivos": [
+   "X El Día - 29 de marzo - Jugoso.pdf"
+  ],
+  "pdf": "documentos/el-dia-1909-03-29.pdf",
+  "texto": "textos/el-dia-1909-03-29.txt",
+  "miniatura": "miniaturas/el-dia-1909-03-29.webp"
+ },
+ {
+  "id": "el-imparcial-1909-03-29",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-29",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Artículo de Benavente"
+  ],
+  "grupo": [],
+  "archivos": [
+   "X El Imparcial - 29 de marzo - Artículo de Benavente.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1909-03-29.pdf",
+  "texto": "textos/el-imparcial-1909-03-29.txt",
+  "miniatura": "miniaturas/el-imparcial-1909-03-29.webp"
+ },
+ {
+  "id": "el-album-ibero-americano-1909-03-30",
+  "tema": "El centenario de Larra",
+  "cabecera": "El Álbum Ibero-Americano",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-30",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "X El álbum ibero-americano - 30 de marzo de 1909.pdf"
+  ],
+  "pdf": "documentos/el-album-ibero-americano-1909-03-30.pdf",
+  "texto": "textos/el-album-ibero-americano-1909-03-30.txt",
+  "miniatura": "miniaturas/el-album-ibero-americano-1909-03-30.webp"
+ },
+ {
+  "id": "la-ilustracion-espanola-y-americana-1909-03-30",
+  "tema": "El centenario de Larra",
+  "cabecera": "La Ilustración Española y Americana",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-30",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   9,
+   10
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [],
+  "archivos": [
+   "La-Ilustracion-espanola-y-americana-30-3-1909.pdf"
+  ],
+  "pdf": "documentos/la-ilustracion-espanola-y-americana-1909-03-30.pdf",
+  "texto": "textos/la-ilustracion-espanola-y-americana-1909-03-30.txt",
+  "miniatura": "miniaturas/la-ilustracion-espanola-y-americana-1909-03-30.webp"
+ },
+ {
+  "id": "la-ilustracion-artistica-1913-05-19",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Ilustración Artística",
+  "ciudad": "Barcelona",
+  "fecha": "1913-05-19",
+  "numero": "",
+  "paginas": [
+   10
+  ],
+  "destacadas": [
+   10
+  ],
+  "menciones": [
+   10
+  ],
+  "miniatura_pagina": 10,
+  "completo": false,
+  "notas": [
+   "Foto simulacro incendio"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "La ilustración artística 19 de mayo de 1913 - Foto simulacro incendio - 10.pdf"
+  ],
+  "pdf": "documentos/la-ilustracion-artistica-1913-05-19.pdf",
+  "texto": "textos/la-ilustracion-artistica-1913-05-19.txt",
+  "miniatura": "miniaturas/la-ilustracion-artistica-1913-05-19.webp"
+ },
+ {
+  "id": "el-globo-1920-07-15",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1920-07-15",
+  "numero": "",
+  "paginas": [
+   3
+  ],
+  "destacadas": [
+   3
+  ],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": false,
+  "notas": [
+   "Obituario · Relacionar con Larra"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El globo 15 de julio de 1920 - 3 - Obituario. Relacionar con Larra.pdf"
+  ],
+  "pdf": "documentos/el-globo-1920-07-15.pdf",
+  "texto": "textos/el-globo-1920-07-15.txt",
+  "miniatura": "miniaturas/el-globo-1920-07-15.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1930-07-14",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1930-07-14",
+  "numero": "",
+  "paginas": [
+   8,
+   9
+  ],
+  "destacadas": [
+   8,
+   9
+  ],
+  "menciones": [
+   8,
+   9
+  ],
+  "miniatura_pagina": 8,
+  "completo": false,
+  "notas": [
+   "Sobre la muerte"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "Sobre la muerte. El Heraldo de Madrid - 14 de julio de 1930 - 8.pdf",
+   "Sobre la muerte. El Heraldo de Madrid - 14 de julio de 1930 - 9.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1930-07-14.pdf",
+  "texto": "textos/heraldo-de-madrid-1930-07-14.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1930-07-14.webp"
+ },
+ {
+  "id": "el-liberal-1931-04-08",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1931-04-08",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Emula a Cavia"
+  ],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "El liberal 8 de abril de 1931 - 1 - Emula a Cavia.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1931-04-08.pdf",
+  "texto": "textos/el-liberal-1931-04-08.txt",
+  "miniatura": "miniaturas/el-liberal-1931-04-08.webp"
+ },
+ {
+  "id": "la-revista-blanca-1935-09-27",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "La Revista Blanca",
+  "ciudad": "Barcelona",
+  "fecha": "1935-09-27",
+  "numero": "",
+  "paginas": [
+   5
+  ],
+  "destacadas": [
+   5
+  ],
+  "menciones": [
+   5
+  ],
+  "miniatura_pagina": 5,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "La revista blanca 27 de septiembre de 1935 - 5.pdf"
+  ],
+  "pdf": "documentos/la-revista-blanca-1935-09-27.pdf",
+  "texto": "textos/la-revista-blanca-1935-09-27.txt",
+  "miniatura": "miniaturas/la-revista-blanca-1935-09-27.webp"
+ },
+ {
+  "id": "caras-y-caretas-1937-01-09",
+  "tema": "Incendio en el Museo de Pinturas",
+  "cabecera": "Caras y Caretas",
+  "ciudad": "Buenos Aires",
+  "fecha": "1937-01-09",
+  "numero": "",
+  "paginas": [
+   5
+  ],
+  "destacadas": [
+   5
+  ],
+  "menciones": [
+   5
+  ],
+  "miniatura_pagina": 5,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Leídos"
+  ],
+  "archivos": [
+   "Caras y caretas - Buenos Aires - 9 de enero de 1937 - 5.pdf"
+  ],
+  "pdf": "documentos/caras-y-caretas-1937-01-09.pdf",
+  "texto": "textos/caras-y-caretas-1937-01-09.txt",
+  "miniatura": "miniaturas/caras-y-caretas-1937-01-09.webp"
+ },
+ {
+  "id": "hora-de-espana-1937-03",
+  "tema": "El centenario de Larra",
+  "cabecera": "Hora de España",
+  "ciudad": "Valencia",
+  "fecha": "1937-03",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66
+  ],
+  "destacadas": [],
+  "menciones": [
+   16,
+   41,
+   56,
+   57,
+   58,
+   64
+  ],
+  "miniatura_pagina": 16,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "1937"
+  ],
+  "archivos": [
+   "Hora-de-Espana-Valencia-3-1937.pdf"
+  ],
+  "pdf": "documentos/hora-de-espana-1937-03.pdf",
+  "texto": "textos/hora-de-espana-1937-03.txt",
+  "miniatura": "miniaturas/hora-de-espana-1937-03.webp"
  }
 ]
