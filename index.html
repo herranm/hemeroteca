@@ -57,6 +57,11 @@
 .hm-case button:hover,.hm-case button[aria-pressed=true]{background:#4a645214}
 .hm-case button[aria-pressed=true]{font-weight:600;text-decoration:none}
 .hm-case button:focus-visible{outline:2px solid var(--gold)}
+.hm-case .prox{padding:4px 8px 0}
+.hm-case .prox .tag{display:inline-block;font:italic 13px/1 "Source Serif 4",serif;color:var(--verm);border:1px solid currentColor;border-radius:12px;padding:4px 10px;margin-bottom:8px}
+.hm-case .prox h4{font:500 16px/1.35 "Source Serif 4",serif;margin:0 0 4px;color:var(--ink)}
+.hm-case .prox p{margin:0;font-size:14px;color:var(--mute);line-height:1.5}
+@media(min-width:1100px){.hm-case-grid{grid-template-columns:repeat(4,1fr)}}
 .hm-tema{background:var(--pale)}
 .hm-tema .wrap{max-width:860px}
 .hm-tema h2{font-size:clamp(28px,3.4vw,38px);margin:0 0 .3em}
@@ -134,7 +139,7 @@
     <div class="orn" aria-hidden="true" style="color:var(--gold)">❦ ❦ ❦</div>
     <h1><span lang="es">Columnas de la nación</span><span lang="en">Columns of the Nation</span></h1>
     <p class="hm-kicker"><span lang="es">Hemeroteca digital · Prensa y monumento en la España del largo siglo XIX</span><span lang="en">A digital newspaper archive · Press and monument in Spain’s long nineteenth century</span></p>
-    <p><span lang="es">Entre 1837 y 1909, la prensa española sostuvo, columna a columna, el imaginario arquitectónico de la nación. Este proyecto de humanidades digitales reúne los periódicos que he recopilado en la Hemeroteca Digital de la Biblioteca Nacional de España en torno a tres edificios convertidos en noticia —el museo, el convento y la tumba— y los convierte en un corpus que se puede buscar, leer a distancia y descargar.</span><span lang="en">Between 1837 and 1909, the Spanish press held up, column by column, the architectural imaginary of the nation. This digital humanities project gathers the newspapers I have compiled from the Digital Newspaper Library of the Biblioteca Nacional de España around three buildings that became news —the museum, the convent and the tomb— and turns them into a corpus that can be searched, read at a distance and downloaded. Documents are in Spanish.</span></p>
+    <p><span lang="es">Entre 1837 y 1909, la prensa española sostuvo, columna a columna, el imaginario arquitectónico de la nación. Este proyecto de humanidades digitales reúne los periódicos que he recopilado en la Hemeroteca Digital de la Biblioteca Nacional de España en torno a edificios convertidos en noticia —el museo, el convento, la tumba y, próximamente, el tribunal— y los convierte en un corpus que se puede buscar, leer a distancia y descargar.</span><span lang="en">Between 1837 and 1909, the Spanish press held up, column by column, the architectural imaginary of the nation. This digital humanities project gathers the newspapers I have compiled from the Digital Newspaper Library of the Biblioteca Nacional de España around buildings that became news —the museum, the convent, the tomb and, soon, the court— and turns them into a corpus that can be searched, read at a distance and downloaded. Documents are in Spanish.</span></p>
     <p class="stats" id="stats"></p>
   </div>
 </section>
@@ -161,8 +166,8 @@
 
 <section class="band hm-casos" aria-labelledby="casos-h">
   <div class="wrap">
-    <h2 id="casos-h"><span lang="es">Tres casos</span><span lang="en">Three cases</span></h2>
-    <p class="hm-casos-n"><span lang="es">La prensa como narrador poco fiable, altavoz y sordina: tres momentos en que un monumento puso a prueba el relato de la nación y su relación con la modernidad.</span><span lang="en">The press as unreliable narrator, loudspeaker and mute: three moments in which a monument tested the story of the nation and its relationship with modernity.</span></p>
+    <h2 id="casos-h"><span lang="es">Cuatro casos</span><span lang="en">Four cases</span></h2>
+    <p class="hm-casos-n"><span lang="es">La prensa como narrador poco fiable, altavoz y sordina: momentos en que un edificio puso a prueba el relato de la nación y su relación con la modernidad.</span><span lang="en">The press as unreliable narrator, loudspeaker and mute: moments in which a building tested the story of the nation and its relationship with modernity.</span></p>
     <div class="hm-case-grid" id="casos"></div>
   </div>
 </section>
@@ -225,11 +230,17 @@
       ['El suicidio de Larra', 'El suicidio de Larra (1837)', 'Larra’s suicide (1837)'],
       ['El traslado del cadáver de Larra', 'Los traslados (1843 y 1902)', 'The reburials (1843 and 1902)'],
       ['El panteón de 1869', 'El panteón de 1869', 'The 1869 pantheon'],
-      ['El centenario de Larra', 'El centenario (1909)', 'The centenary (1909)']]}
+      ['El centenario de Larra', 'El centenario (1909)', 'The centenary (1909)']]},
+    // Casos en preparación: se anuncian sin documentos hasta que estén listos.
+    {n: 'IV', es: 'El tribunal', en: 'The court', temas: [], prox: [
+      ['El proceso de <em>La prostituta</em> (1884)', 'The trial of <em>La prostituta</em> (1884)',
+       'La novela de Eduardo López Bago fue denunciada por inmoral y llevada a los tribunales, en un proceso que la prensa siguió de cerca y en el que se discutió hasta dónde podía llegar el naturalismo.',
+       'Eduardo López Bago’s novel was denounced as immoral and taken to court, in a trial closely followed by the press that debated how far naturalism could go.']]}
   ];
   const LEMA = {I: ['Un fuego imaginado para salvar el Prado.', 'An imagined fire to save the Prado.'],
                 II: ['El estreno con el que Galdós quiso sacar a España del convento.', 'The premiere with which Galdós sought to take Spain out of the convent.'],
-                III: ['Larra: dos tumbas, un panteón y una lápida.', 'Larra: two tombs, a pantheon and a plaque.']};
+                III: ['Larra: dos tumbas, un panteón y una lápida.', 'Larra: two tombs, a pantheon and a plaque.'],
+                IV: ['La novela en el banquillo.', 'The novel in the dock.']};
   const TEMAS = {
     'Incendio en el Museo de Pinturas': {
       es: '<h2>El incendio del Museo de Pinturas (1891)</h2><p>La noche del 25 de noviembre de 1891, Mariano de Cavia publicó en la segunda página de <em>El Liberal</em> la crónica de un incendio que estaba devorando el Museo del Prado. Era falso: un fuego imaginado para denunciar el abandono del edificio —viviendas de empleados, braseros, cocinas y techumbres de madera seca— y espolear a Aureliano Linares Rivas, recién nombrado ministro de Fomento.</p><p>Aquí se reúnen la crónica, las reacciones de la prensa conservadora y progresista en los días siguientes y los ecos que el episodio siguió teniendo en el siglo XX.</p>',
@@ -280,7 +291,7 @@
   const temas = temasOrd;
   $('f-tema').value = temas[0];
   const nTema = t => docs.filter(d => d.tema === t).length;
-  $('casos').innerHTML = CASOS.map(c => `<article class="hm-case"><div class="num">${c.n}.</div><h3>${bi(c.es, c.en)}</h3><p class="lema">${bi(...LEMA[c.n])}</p><ul>${c.temas.filter(t => nTema(t[0])).map(t => `<li><button type="button" data-tema="${t[0]}">${bi(t[1], t[2])} <small>${nTema(t[0])}</small></button></li>`).join('')}</ul></article>`).join('');
+  $('casos').innerHTML = CASOS.map(c => `<article class="hm-case"><div class="num">${c.n}.</div><h3>${bi(c.es, c.en)}</h3><p class="lema">${bi(...LEMA[c.n])}</p><ul>${c.temas.filter(t => nTema(t[0])).map(t => `<li><button type="button" data-tema="${t[0]}">${bi(t[1], t[2])} <small>${nTema(t[0])}</small></button></li>`).join('')}</ul>${(c.prox || []).map(t => `<div class="prox"><span class="tag">${bi('En preparación', 'In preparation')}</span><h4>${bi(t[0], t[1])}</h4><p>${bi(t[2], t[3])}</p></div>`).join('')}</article>`).join('');
   $('casos').addEventListener('click', e => { const b = e.target.closest('button[data-tema]'); if (!b) return;
     $('f-tema').value = b.dataset.tema; dia = ''; pintar().then(() => $('tema-wrap').scrollIntoView({behavior: 'smooth'})); });
 
