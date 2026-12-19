@@ -1,0 +1,2272 @@
+[
+ {
+  "id": "el-progreso-1884-10-16",
+  "tema": "Electra",
+  "cabecera": "El Progreso",
+  "ciudad": "",
+  "fecha": "1884-10-16",
+  "numero": "8",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "el-progreso-periodico-democratico-de-la-marina-num-8-16-de-octubre-de-1884-933746.pdf"
+  ],
+  "pdf": "documentos/el-progreso-1884-10-16.pdf",
+  "texto": "textos/el-progreso-1884-10-16.txt",
+  "miniatura": "miniaturas/el-progreso-1884-10-16.webp"
+ },
+ {
+  "id": "el-correo-militar-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "El Correo Militar",
+  "ciudad": "Madrid",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2,
+   3
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "31 de enero",
+   "Resto"
+  ],
+  "archivos": [
+   "El correo militar 31 de enero 1901 - 2.pdf",
+   "La correspondencia militar 31 de enero de 1901 - 2.pdf",
+   "El-Correo-militar-31-1-1901.pdf"
+  ],
+  "pdf": "documentos/el-correo-militar-1901-01-31.pdf",
+  "texto": "textos/el-correo-militar-1901-01-31.txt",
+  "miniatura": "miniaturas/el-correo-militar-1901-01-31.webp"
+ },
+ {
+  "id": "el-dia-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "El Día",
+  "ciudad": "Madrid",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "31 de enero"
+  ],
+  "archivos": [
+   "El Día 31 de enero de 1901 - 1.pdf"
+  ],
+  "pdf": "documentos/el-dia-1901-01-31.pdf",
+  "texto": "textos/el-dia-1901-01-31.txt",
+  "miniatura": "miniaturas/el-dia-1901-01-31.webp"
+ },
+ {
+  "id": "el-globo-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "31 de enero"
+  ],
+  "archivos": [
+   "El Globo 31 de enero de 1901 - 1.pdf",
+   "El Globo 31 de enero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/el-globo-1901-01-31.pdf",
+  "texto": "textos/el-globo-1901-01-31.txt",
+  "miniatura": "miniaturas/el-globo-1901-01-31.webp"
+ },
+ {
+  "id": "el-heraldo-militar-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "El Heraldo Militar",
+  "ciudad": "Madrid",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2,
+   3
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [
+   "Referencia errónea"
+  ],
+  "grupo": [
+   "31 de enero",
+   "Resto"
+  ],
+  "archivos": [
+   "Heraldo Militar 31 de enero de 1901 - 2 - Referencia errónea .pdf",
+   "El-Heraldo-militar-Madrid-31-1-1901.pdf"
+  ],
+  "pdf": "documentos/el-heraldo-militar-1901-01-31.pdf",
+  "texto": "textos/el-heraldo-militar-1901-01-31.txt",
+  "miniatura": "miniaturas/el-heraldo-militar-1901-01-31.webp"
+ },
+ {
+  "id": "el-imparcial-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "31 de enero"
+  ],
+  "archivos": [
+   "El imparcial 31 de enero de 1901 - 1.pdf",
+   "El imparcial 31 de enero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1901-01-31.pdf",
+  "texto": "textos/el-imparcial-1901-01-31.txt",
+  "miniatura": "miniaturas/el-imparcial-1901-01-31.webp"
+ },
+ {
+  "id": "el-liberal-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "31 de enero"
+  ],
+  "archivos": [
+   "El liberal 31 de enero de 1901 - 1.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1901-01-31.pdf",
+  "texto": "textos/el-liberal-1901-01-31.txt",
+  "miniatura": "miniaturas/el-liberal-1901-01-31.webp"
+ },
+ {
+  "id": "el-pais-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "31 de enero"
+  ],
+  "archivos": [
+   "El País 31 enero 1901 - 1.pdf",
+   "El País 31 enero 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/el-pais-1901-01-31.pdf",
+  "texto": "textos/el-pais-1901-01-31.txt",
+  "miniatura": "miniaturas/el-pais-1901-01-31.webp"
+ },
+ {
+  "id": "el-siglo-futuro-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "El Siglo Futuro",
+  "ciudad": "Madrid",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "31 de enero"
+  ],
+  "archivos": [
+   "El siglo futuro 31 de enero de 1901 - 1.pdf",
+   "El siglo futuro 31 de enero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/el-siglo-futuro-1901-01-31.pdf",
+  "texto": "textos/el-siglo-futuro-1901-01-31.txt",
+  "miniatura": "miniaturas/el-siglo-futuro-1901-01-31.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "31 de enero"
+  ],
+  "archivos": [
+   "El-Heraldo-de-Madrid-31-1-1901.pdf",
+   "Heraldo de Madrid 31 de enero de 1901 - 1.pdf",
+   "Heraldo de Madrid 31 de enero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1901-01-31.pdf",
+  "texto": "textos/heraldo-de-madrid-1901-01-31.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1901-01-31.webp"
+ },
+ {
+  "id": "la-correspondencia-militar-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "La Correspondencia Militar",
+  "ciudad": "Madrid",
+  "fecha": "1901-01-31",
+  "numero": "7.013",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2,
+   3
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "La-Correspondencia-militar-31-1-1901-n-o-7-013.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-militar-1901-01-31.pdf",
+  "texto": "textos/la-correspondencia-militar-1901-01-31.txt",
+  "miniatura": "miniaturas/la-correspondencia-militar-1901-01-31.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   3,
+   4
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "31 de enero"
+  ],
+  "archivos": [
+   "La correspondencia de España 31 de enero de 1901 - 3.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1901-01-31.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1901-01-31.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1901-01-31.webp"
+ },
+ {
+  "id": "la-dinastia-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "La Dinastía",
+  "ciudad": "Barcelona",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "No lo menciona"
+  ],
+  "grupo": [
+   "31 de enero"
+  ],
+  "archivos": [
+   "La Dinastía 31 de enero de 1901 - 1 - No lo menciona.pdf"
+  ],
+  "pdf": "documentos/la-dinastia-1901-01-31.pdf",
+  "texto": "textos/la-dinastia-1901-01-31.txt",
+  "miniatura": "miniaturas/la-dinastia-1901-01-31.webp"
+ },
+ {
+  "id": "la-vanguardia-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "La Vanguardia",
+  "ciudad": "Barcelona",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "destacadas": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "menciones": [
+   2,
+   3,
+   5
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "31 de enero"
+  ],
+  "archivos": [
+   "La Vanguardia 31 de enero de 1901 - 2.pdf",
+   "La Vanguardia 31 de enero de 1901 - 3.pdf",
+   "La Vanguardia 31 de enero de 1901 - 4.pdf",
+   "La vanguardia 2 - 31 de enero de 1901 - 5 de 8.pdf"
+  ],
+  "pdf": "documentos/la-vanguardia-1901-01-31.pdf",
+  "texto": "textos/la-vanguardia-1901-01-31.txt",
+  "miniatura": "miniaturas/la-vanguardia-1901-01-31.webp"
+ },
+ {
+  "id": "la-epoca-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "31 de enero"
+  ],
+  "archivos": [
+   "La Época 31 de enero de 1901 - 1.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1901-01-31.pdf",
+  "texto": "textos/la-epoca-1901-01-31.txt",
+  "miniatura": "miniaturas/la-epoca-1901-01-31.webp"
+ },
+ {
+  "id": "las-noticias-1901-01-31",
+  "tema": "Electra",
+  "cabecera": "Las Noticias",
+  "ciudad": "Barcelona",
+  "fecha": "1901-01-31",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [
+   "No lo menciona"
+  ],
+  "grupo": [
+   "31 de enero"
+  ],
+  "archivos": [
+   "Las noticias 31 de enero de 1901 - 1 - No lo menciona.pdf"
+  ],
+  "pdf": "documentos/las-noticias-1901-01-31.pdf",
+  "texto": "textos/las-noticias-1901-01-31.txt",
+  "miniatura": "miniaturas/las-noticias-1901-01-31.webp"
+ },
+ {
+  "id": "el-dia-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "El Día",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-01",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1,
+   2,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El Día 1 de febrero de 1901 - 1.pdf",
+   "El-Dia-Madrid-1881-1-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-dia-1901-02-01.pdf",
+  "texto": "textos/el-dia-1901-02-01.txt",
+  "miniatura": "miniaturas/el-dia-1901-02-01.webp"
+ },
+ {
+  "id": "el-globo-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-01",
+  "numero": "9.189",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El Globo 1 de febrero de 1901 - 1.pdf",
+   "El Globo 1 de febrero de 1901 - 2.pdf",
+   "El-Globo-Madrid-1875-1-2-1901-n-o-9-189.pdf"
+  ],
+  "pdf": "documentos/el-globo-1901-02-01.pdf",
+  "texto": "textos/el-globo-1901-02-01.txt",
+  "miniatura": "miniaturas/el-globo-1901-02-01.webp"
+ },
+ {
+  "id": "el-heraldo-militar-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "El Heraldo Militar",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-01",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El Heraldo Militar 1 de febrero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/el-heraldo-militar-1901-02-01.pdf",
+  "texto": "textos/el-heraldo-militar-1901-02-01.txt",
+  "miniatura": "miniaturas/el-heraldo-militar-1901-02-01.webp"
+ },
+ {
+  "id": "el-imparcial-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-01",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El imparcial 1 de febrero de 1901 - 1.pdf",
+   "El imparcial 1 de febrero de 1901 - 2.pdf",
+   "El-Imparcial-Madrid-1867-1-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1901-02-01.pdf",
+  "texto": "textos/el-imparcial-1901-02-01.txt",
+  "miniatura": "miniaturas/el-imparcial-1901-02-01.webp"
+ },
+ {
+  "id": "el-liberal-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-01",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El liberal 1 de febrero de 1901 - 1.pdf",
+   "El-Liberal-Madrid-1879-1-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1901-02-01.pdf",
+  "texto": "textos/el-liberal-1901-02-01.txt",
+  "miniatura": "miniaturas/el-liberal-1901-02-01.webp"
+ },
+ {
+  "id": "el-pais-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-01",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El País 1 de febrero 1901 - 1.pdf",
+   "El País 1 de febrero 1901 - 2.pdf",
+   "El-Pais-Madrid-1887-1-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-pais-1901-02-01.pdf",
+  "texto": "textos/el-pais-1901-02-01.txt",
+  "miniatura": "miniaturas/el-pais-1901-02-01.webp"
+ },
+ {
+  "id": "el-siglo-futuro-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "El Siglo Futuro",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-01",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El siglo futuro 1 de febrero de 1901 - 1.pdf",
+   "El siglo futuro 1 de febrero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/el-siglo-futuro-1901-02-01.pdf",
+  "texto": "textos/el-siglo-futuro-1901-02-01.txt",
+  "miniatura": "miniaturas/el-siglo-futuro-1901-02-01.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-01",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Heraldo-de-Madrid-1-2-1901.pdf",
+   "Heraldo de Madrid 1 de febrero de 1901 - 1.pdf",
+   "Heraldo de Madrid 1 de febrero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1901-02-01.pdf",
+  "texto": "textos/heraldo-de-madrid-1901-02-01.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1901-02-01.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-01",
+  "numero": "15.703",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "La-Correspondencia-de-Espana-1-2-1901-n-o-15-703.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1901-02-01.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1901-02-01.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1901-02-01.webp"
+ },
+ {
+  "id": "la-dinastia-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "La Dinastía",
+  "ciudad": "Barcelona",
+  "fecha": "1901-02-01",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "La Dinastía 1 de febrero de 1901 - 1.pdf",
+   "La Dinastía 1 de febrero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/la-dinastia-1901-02-01.pdf",
+  "texto": "textos/la-dinastia-1901-02-01.txt",
+  "miniatura": "miniaturas/la-dinastia-1901-02-01.webp"
+ },
+ {
+  "id": "la-vanguardia-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "La Vanguardia",
+  "ciudad": "Barcelona",
+  "fecha": "1901-02-01",
+  "numero": "",
+  "paginas": [
+   5,
+   6
+  ],
+  "destacadas": [
+   5,
+   6
+  ],
+  "menciones": [
+   5,
+   6
+  ],
+  "miniatura_pagina": 5,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "La vanguardia 1 de febrero - 5 de 8.pdf",
+   "La vanguardia 1 de febrero - 6 de 8.pdf"
+  ],
+  "pdf": "documentos/la-vanguardia-1901-02-01.pdf",
+  "texto": "textos/la-vanguardia-1901-02-01.txt",
+  "miniatura": "miniaturas/la-vanguardia-1901-02-01.webp"
+ },
+ {
+  "id": "la-epoca-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-01",
+  "numero": "18.193",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "La Época 1 de febrero de 1901 - 2.pdf",
+   "La-Epoca-Madrid-1849-1-2-1901-n-o-18-193.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1901-02-01.pdf",
+  "texto": "textos/la-epoca-1901-02-01.txt",
+  "miniatura": "miniaturas/la-epoca-1901-02-01.webp"
+ },
+ {
+  "id": "las-noticias-1901-02-01",
+  "tema": "Electra",
+  "cabecera": "Las Noticias",
+  "ciudad": "Barcelona",
+  "fecha": "1901-02-01",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "Las noticias 1 de febrero de 1901 - 3.pdf"
+  ],
+  "pdf": "documentos/las-noticias-1901-02-01.pdf",
+  "texto": "textos/las-noticias-1901-02-01.txt",
+  "miniatura": "miniaturas/las-noticias-1901-02-01.webp"
+ },
+ {
+  "id": "el-correo-militar-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "El Correo Militar",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El correo militar 2 de febrero de 1901 - 2 .pdf"
+  ],
+  "pdf": "documentos/el-correo-militar-1901-02-02.pdf",
+  "texto": "textos/el-correo-militar-1901-02-02.txt",
+  "miniatura": "miniaturas/el-correo-militar-1901-02-02.webp"
+ },
+ {
+  "id": "el-dia-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "El Día",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   1,
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El Día 2 de febrero de 1901 - 1.pdf",
+   "El Día 2 de febrero de 1901 - 2.pdf",
+   "El-Dia-Madrid-1881-2-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-dia-1901-02-02.pdf",
+  "texto": "textos/el-dia-1901-02-02.txt",
+  "miniatura": "miniaturas/el-dia-1901-02-02.webp"
+ },
+ {
+  "id": "el-globo-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "9.190",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El Globo 2 de febrero de 1901 .pdf",
+   "El-Globo-Madrid-1875-2-2-1901-n-o-9-190.pdf"
+  ],
+  "pdf": "documentos/el-globo-1901-02-02.pdf",
+  "texto": "textos/el-globo-1901-02-02.txt",
+  "miniatura": "miniaturas/el-globo-1901-02-02.webp"
+ },
+ {
+  "id": "el-heraldo-militar-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "El Heraldo Militar",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "Heraldo militar 2 de febrero de 1901 - 1.pdf"
+  ],
+  "pdf": "documentos/el-heraldo-militar-1901-02-02.pdf",
+  "texto": "textos/el-heraldo-militar-1901-02-02.txt",
+  "miniatura": "miniaturas/el-heraldo-militar-1901-02-02.webp"
+ },
+ {
+  "id": "el-imparcial-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El imparcial 2 de febrero de 1901 - 1.pdf",
+   "El imparcial 2 de febrero de 1901 - 2.pdf",
+   "El-Imparcial-Madrid-1867-2-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1901-02-02.pdf",
+  "texto": "textos/el-imparcial-1901-02-02.txt",
+  "miniatura": "miniaturas/el-imparcial-1901-02-02.webp"
+ },
+ {
+  "id": "el-liberal-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El liberal 2 de febrero de 1901 - 1.pdf",
+   "El-Liberal-Madrid-1879-2-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1901-02-02.pdf",
+  "texto": "textos/el-liberal-1901-02-02.txt",
+  "miniatura": "miniaturas/el-liberal-1901-02-02.webp"
+ },
+ {
+  "id": "el-motin-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "El Motín",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El Motín 2 de febrero de 1901 - 1.pdf"
+  ],
+  "pdf": "documentos/el-motin-1901-02-02.pdf",
+  "texto": "textos/el-motin-1901-02-02.txt",
+  "miniatura": "miniaturas/el-motin-1901-02-02.webp"
+ },
+ {
+  "id": "el-nuevo-regimen-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "El Nuevo Régimen",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   1
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El nuevo régimen 2 de febrero de 1901 - 1.pdf"
+  ],
+  "pdf": "documentos/el-nuevo-regimen-1901-02-02.pdf",
+  "texto": "textos/el-nuevo-regimen-1901-02-02.txt",
+  "miniatura": "miniaturas/el-nuevo-regimen-1901-02-02.webp"
+ },
+ {
+  "id": "el-pais-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El País 2 de febrero 1901 - 1.pdf",
+   "El País 2 de febrero 1901 - 2.pdf",
+   "El-Pais-Madrid-1887-2-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-pais-1901-02-02.pdf",
+  "texto": "textos/el-pais-1901-02-02.txt",
+  "miniatura": "miniaturas/el-pais-1901-02-02.webp"
+ },
+ {
+  "id": "el-siglo-futuro-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "El Siglo Futuro",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El siglo futuro 2 de febrero de 1901 - 1.pdf",
+   "El siglo futuro 2 de febrero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/el-siglo-futuro-1901-02-02.pdf",
+  "texto": "textos/el-siglo-futuro-1901-02-02.txt",
+  "miniatura": "miniaturas/el-siglo-futuro-1901-02-02.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Heraldo-de-Madrid-2-2-1901.pdf",
+   "Heraldo de Madrid 2 de febrero de 1901 - 1.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1901-02-02.pdf",
+  "texto": "textos/heraldo-de-madrid-1901-02-02.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1901-02-02.webp"
+ },
+ {
+  "id": "la-correspondencia-de-espana-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "La Correspondencia de España",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "15.704",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   3
+  ],
+  "menciones": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "La correspondencia de España 2 de febrero de 1901 - 3.pdf",
+   "La-Correspondencia-de-Espana-2-2-1901-n-o-15-704.pdf"
+  ],
+  "pdf": "documentos/la-correspondencia-de-espana-1901-02-02.pdf",
+  "texto": "textos/la-correspondencia-de-espana-1901-02-02.txt",
+  "miniatura": "miniaturas/la-correspondencia-de-espana-1901-02-02.webp"
+ },
+ {
+  "id": "la-dinastia-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "La Dinastía",
+  "ciudad": "Barcelona",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   1,
+   2
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": false,
+  "notas": [
+   "Editorial"
+  ],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "La Dinastía 2 de febrero de 1901 - 1 - Editorial.pdf",
+   "La Dinastía 2 de febrero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/la-dinastia-1901-02-02.pdf",
+  "texto": "textos/la-dinastia-1901-02-02.txt",
+  "miniatura": "miniaturas/la-dinastia-1901-02-02.webp"
+ },
+ {
+  "id": "la-vanguardia-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "La Vanguardia",
+  "ciudad": "Barcelona",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   6
+  ],
+  "destacadas": [
+   6
+  ],
+  "menciones": [
+   6
+  ],
+  "miniatura_pagina": 6,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "La vanguardia 2 de febrero - 6 de 8.pdf"
+  ],
+  "pdf": "documentos/la-vanguardia-1901-02-02.pdf",
+  "texto": "textos/la-vanguardia-1901-02-02.txt",
+  "miniatura": "miniaturas/la-vanguardia-1901-02-02.webp"
+ },
+ {
+  "id": "la-epoca-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-02",
+  "numero": "18.194",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   1,
+   2,
+   3
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "La Época 2 de febrero de 1901 - 2.pdf",
+   "La-Epoca-Madrid-1849-2-2-1901-n-o-18-194.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1901-02-02.pdf",
+  "texto": "textos/la-epoca-1901-02-02.txt",
+  "miniatura": "miniaturas/la-epoca-1901-02-02.webp"
+ },
+ {
+  "id": "las-noticias-1901-02-02",
+  "tema": "Electra",
+  "cabecera": "Las Noticias",
+  "ciudad": "Barcelona",
+  "fecha": "1901-02-02",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "Las noticias 2 de febrero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/las-noticias-1901-02-02.pdf",
+  "texto": "textos/las-noticias-1901-02-02.txt",
+  "miniatura": "miniaturas/las-noticias-1901-02-02.webp"
+ },
+ {
+  "id": "el-globo-1901-02-03",
+  "tema": "Electra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-03",
+  "numero": "9.191",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El Globo 3 de febrero de 1901 - 1.pdf",
+   "El-Globo-Madrid-1875-3-2-1901-n-o-9-191.pdf"
+  ],
+  "pdf": "documentos/el-globo-1901-02-03.pdf",
+  "texto": "textos/el-globo-1901-02-03.txt",
+  "miniatura": "miniaturas/el-globo-1901-02-03.webp"
+ },
+ {
+  "id": "el-imparcial-1901-02-03",
+  "tema": "Electra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-03",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Imparcial-Madrid-1867-3-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1901-02-03.pdf",
+  "texto": "textos/el-imparcial-1901-02-03.txt",
+  "miniatura": "miniaturas/el-imparcial-1901-02-03.webp"
+ },
+ {
+  "id": "el-pais-1901-02-03",
+  "tema": "Electra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-03",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1,
+   2,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El País 3 de febrero 1901 - 1.pdf",
+   "El País 3 de febrero 1901 - 2.pdf",
+   "El-Pais-Madrid-1887-3-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-pais-1901-02-03.pdf",
+  "texto": "textos/el-pais-1901-02-03.txt",
+  "miniatura": "miniaturas/el-pais-1901-02-03.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1901-02-03",
+  "tema": "Electra",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-03",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   3
+  ],
+  "menciones": [
+   2,
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Heraldo-de-Madrid-3-2-1901.pdf",
+   "Heraldo de Madrid 3 de febrero de 1901 - 3.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1901-02-03.pdf",
+  "texto": "textos/heraldo-de-madrid-1901-02-03.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1901-02-03.webp"
+ },
+ {
+  "id": "la-epoca-1901-02-03",
+  "tema": "Electra",
+  "cabecera": "La Época",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-03",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "La Época 3 de febrero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/la-epoca-1901-02-03.pdf",
+  "texto": "textos/la-epoca-1901-02-03.txt",
+  "miniatura": "miniaturas/la-epoca-1901-02-03.webp"
+ },
+ {
+  "id": "las-noticias-1901-02-03",
+  "tema": "Electra",
+  "cabecera": "Las Noticias",
+  "ciudad": "Barcelona",
+  "fecha": "1901-02-03",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "Las-Noticias-Barcelona-3-2-1901.pdf"
+  ],
+  "pdf": "documentos/las-noticias-1901-02-03.pdf",
+  "texto": "textos/las-noticias-1901-02-03.txt",
+  "miniatura": "miniaturas/las-noticias-1901-02-03.webp"
+ },
+ {
+  "id": "el-dia-1901-02-04",
+  "tema": "Electra",
+  "cabecera": "El Día",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-04",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Dia-Madrid-1881-4-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-dia-1901-02-04.pdf",
+  "texto": "textos/el-dia-1901-02-04.txt",
+  "miniatura": "miniaturas/el-dia-1901-02-04.webp"
+ },
+ {
+  "id": "el-globo-1901-02-04",
+  "tema": "Electra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-04",
+  "numero": "9.192",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El Globo 4 de febrero de 1901 - 1.pdf",
+   "El-Globo-Madrid-1875-4-2-1901-n-o-9-192.pdf"
+  ],
+  "pdf": "documentos/el-globo-1901-02-04.pdf",
+  "texto": "textos/el-globo-1901-02-04.txt",
+  "miniatura": "miniaturas/el-globo-1901-02-04.webp"
+ },
+ {
+  "id": "el-imparcial-1901-02-04",
+  "tema": "Electra",
+  "cabecera": "El Imparcial",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-04",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [],
+  "menciones": [
+   3,
+   4
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Imparcial-Madrid-1867-4-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-imparcial-1901-02-04.pdf",
+  "texto": "textos/el-imparcial-1901-02-04.txt",
+  "miniatura": "miniaturas/el-imparcial-1901-02-04.webp"
+ },
+ {
+  "id": "el-liberal-1901-02-04",
+  "tema": "Electra",
+  "cabecera": "El Liberal",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-04",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Liberal-Madrid-1879-4-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-liberal-1901-02-04.pdf",
+  "texto": "textos/el-liberal-1901-02-04.txt",
+  "miniatura": "miniaturas/el-liberal-1901-02-04.webp"
+ },
+ {
+  "id": "el-pais-1901-02-04",
+  "tema": "Electra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-04",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El País 4 de febrero 1901 - 1.pdf",
+   "El País 4 de febrero 1901 - 2.pdf",
+   "El-Pais-Madrid-1887-4-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-pais-1901-02-04.pdf",
+  "texto": "textos/el-pais-1901-02-04.txt",
+  "miniatura": "miniaturas/el-pais-1901-02-04.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1901-02-04",
+  "tema": "Electra",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-04",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Heraldo-de-Madrid-4-2-1901.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1901-02-04.pdf",
+  "texto": "textos/heraldo-de-madrid-1901-02-04.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1901-02-04.webp"
+ },
+ {
+  "id": "las-noticias-1901-02-04",
+  "tema": "Electra",
+  "cabecera": "Las Noticias",
+  "ciudad": "Barcelona",
+  "fecha": "1901-02-04",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "Las-Noticias-Barcelona-4-2-1901.pdf"
+  ],
+  "pdf": "documentos/las-noticias-1901-02-04.pdf",
+  "texto": "textos/las-noticias-1901-02-04.txt",
+  "miniatura": "miniaturas/las-noticias-1901-02-04.webp"
+ },
+ {
+  "id": "el-dia-1901-02-05",
+  "tema": "Electra",
+  "cabecera": "El Día",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-05",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   3
+  ],
+  "miniatura_pagina": 3,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Dia-Madrid-1881-5-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-dia-1901-02-05.pdf",
+  "texto": "textos/el-dia-1901-02-05.txt",
+  "miniatura": "miniaturas/el-dia-1901-02-05.webp"
+ },
+ {
+  "id": "el-globo-1901-02-05",
+  "tema": "Electra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-05",
+  "numero": "9.193",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Globo-Madrid-1875-5-2-1901-n-o-9-193.pdf"
+  ],
+  "pdf": "documentos/el-globo-1901-02-05.pdf",
+  "texto": "textos/el-globo-1901-02-05.txt",
+  "miniatura": "miniaturas/el-globo-1901-02-05.webp"
+ },
+ {
+  "id": "el-pais-1901-02-05",
+  "tema": "Electra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-05",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El País 5 de febrero 1901 - 1.pdf",
+   "El-Pais-Madrid-1887-5-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-pais-1901-02-05.pdf",
+  "texto": "textos/el-pais-1901-02-05.txt",
+  "miniatura": "miniaturas/el-pais-1901-02-05.webp"
+ },
+ {
+  "id": "heraldo-de-madrid-1901-02-05",
+  "tema": "Electra",
+  "cabecera": "Heraldo de Madrid",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-05",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2,
+   4,
+   6
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Heraldo-de-Madrid-5-2-1901.pdf"
+  ],
+  "pdf": "documentos/heraldo-de-madrid-1901-02-05.pdf",
+  "texto": "textos/heraldo-de-madrid-1901-02-05.txt",
+  "miniatura": "miniaturas/heraldo-de-madrid-1901-02-05.webp"
+ },
+ {
+  "id": "las-noticias-1901-02-05",
+  "tema": "Electra",
+  "cabecera": "Las Noticias",
+  "ciudad": "Barcelona",
+  "fecha": "1901-02-05",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "Las-Noticias-Barcelona-5-2-1901.pdf"
+  ],
+  "pdf": "documentos/las-noticias-1901-02-05.pdf",
+  "texto": "textos/las-noticias-1901-02-05.txt",
+  "miniatura": "miniaturas/las-noticias-1901-02-05.webp"
+ },
+ {
+  "id": "el-globo-1901-02-06",
+  "tema": "Electra",
+  "cabecera": "El Globo",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-06",
+  "numero": "",
+  "paginas": [
+   2
+  ],
+  "destacadas": [
+   2
+  ],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": false,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El Globo 6 de febrero de 1901 - 2.pdf"
+  ],
+  "pdf": "documentos/el-globo-1901-02-06.pdf",
+  "texto": "textos/el-globo-1901-02-06.txt",
+  "miniatura": "miniaturas/el-globo-1901-02-06.webp"
+ },
+ {
+  "id": "el-pais-1901-02-06",
+  "tema": "Electra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-06",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [
+   1,
+   2
+  ],
+  "menciones": [
+   1
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El País 6 de febrero 1901 - 1.pdf",
+   "El País 6 de febrero 1901 - 2.pdf",
+   "El-Pais-Madrid-1887-6-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-pais-1901-02-06.pdf",
+  "texto": "textos/el-pais-1901-02-06.txt",
+  "miniatura": "miniaturas/el-pais-1901-02-06.webp"
+ },
+ {
+  "id": "el-pais-1901-02-07",
+  "tema": "Electra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-07",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Pais-Madrid-1887-7-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-pais-1901-02-07.pdf",
+  "texto": "textos/el-pais-1901-02-07.txt",
+  "miniatura": "miniaturas/el-pais-1901-02-07.webp"
+ },
+ {
+  "id": "el-pais-1901-02-08",
+  "tema": "Electra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-08",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   3
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Pais-Madrid-1887-8-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-pais-1901-02-08.pdf",
+  "texto": "textos/el-pais-1901-02-08.txt",
+  "miniatura": "miniaturas/el-pais-1901-02-08.webp"
+ },
+ {
+  "id": "el-pais-1901-02-09",
+  "tema": "Electra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-09",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   1,
+   2
+  ],
+  "miniatura_pagina": 1,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Pais-Madrid-1887-9-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-pais-1901-02-09.pdf",
+  "texto": "textos/el-pais-1901-02-09.txt",
+  "miniatura": "miniaturas/el-pais-1901-02-09.webp"
+ },
+ {
+  "id": "el-pais-1901-02-10",
+  "tema": "Electra",
+  "cabecera": "El País",
+  "ciudad": "Madrid",
+  "fecha": "1901-02-10",
+  "numero": "",
+  "paginas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "destacadas": [],
+  "menciones": [
+   2
+  ],
+  "miniatura_pagina": 2,
+  "completo": true,
+  "notas": [],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "El-Pais-Madrid-1887-10-2-1901.pdf"
+  ],
+  "pdf": "documentos/el-pais-1901-02-10.pdf",
+  "texto": "textos/el-pais-1901-02-10.txt",
+  "miniatura": "miniaturas/el-pais-1901-02-10.webp"
+ },
+ {
+  "id": "la-lectura-dominical-1909-03-27",
+  "tema": "Electra",
+  "cabecera": "La Lectura Dominical",
+  "ciudad": "Madrid",
+  "fecha": "1909-03-27",
+  "numero": "",
+  "paginas": [
+   10
+  ],
+  "destacadas": [
+   10
+  ],
+  "menciones": [
+   10
+  ],
+  "miniatura_pagina": 10,
+  "completo": false,
+  "notas": [
+   "Habla sobre Galdós"
+  ],
+  "grupo": [
+   "Resto"
+  ],
+  "archivos": [
+   "La lectura dominical - 27 de marzo de 1909 - 10 - Habla sobre Galdós.pdf"
+  ],
+  "pdf": "documentos/la-lectura-dominical-1909-03-27.pdf",
+  "texto": "textos/la-lectura-dominical-1909-03-27.txt",
+  "miniatura": "miniaturas/la-lectura-dominical-1909-03-27.webp"
+ }
+]

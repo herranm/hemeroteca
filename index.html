@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hemeroteca · Miguel Herranz</title>
+<meta name="description" content="Archivo de prensa española del largo siglo XIX procedente de la Hemeroteca Digital de la Biblioteca Nacional de España, organizado por temas y con búsqueda en el texto completo.">
+<link rel="canonical" href="https://miguelherranz.me/hemeroteca/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#2b221c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Miguel Herranz">
+<meta property="og:title" content="Hemeroteca · Miguel Herranz">
+<meta property="og:description" content="Prensa española del largo siglo XIX, organizada por temas y con búsqueda en el texto completo.">
+<meta property="og:url" content="https://miguelherranz.me/hemeroteca/">
+<meta property="og:image" content="https://miguelherranz.me/img/og/inicio.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../css/fuentes.css">
+<link rel="stylesheet" href="../css/estilo.css">
+<style>
+.hm-intro{max-width:860px}
+.hm-intro .stats{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:1.2em;color:var(--gold);font:italic 15px/1.4 "Source Serif 4",serif}
+.hm-intro .stats b{font:500 26px/1 var(--head);color:#fff;font-style:normal;margin-right:6px}
+.hm-tema{background:var(--pale)}
+.hm-tema .wrap{max-width:860px}
+.hm-tema h2{font-size:clamp(28px,3.4vw,38px);margin:0 0 .3em}
+.hm-tema p{margin:0 0 .8em}
+.hm-ctrl{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:14px max(5vw,16px)}
+.hm-ctrl .wrap{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end}
+.hm-ctrl label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute)}
+.hm-ctrl select{max-width:240px}
+.hm-ctrl input[type=search],.hm-ctrl select{font:inherit;font-size:16px;padding:7px 10px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);min-width:0}
+.hm-ctrl input[type=search]{width:min(340px,80vw)}
+.hm-ctrl .chk{flex-direction:row;align-items:center;font-size:15px;color:var(--ink);padding-bottom:8px}
+.hm-ctrl .voy{margin-left:auto;font-size:15px;padding:8px 14px;border:1px solid var(--verm);color:var(--verm);border-radius:4px;text-decoration:none;white-space:nowrap}
+.hm-ctrl .voy:hover{background:var(--verm);color:#fff}
+.hm-res{padding:22px max(5vw,16px) 70px}
+.hm-res .count{color:var(--mute);font-style:italic;margin:0 0 10px}
+.hm-day{font:500 clamp(22px,2.6vw,28px)/1.2 var(--head);margin:34px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--sage)}
+.hm-day small{font:italic 15px "Source Serif 4",serif;color:var(--mute);margin-left:10px}
+.hm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px}
+.doc{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:start}
+.doc .th{display:block;border:1px solid #b38b4599;box-shadow:0 0 0 3px var(--bg),0 0 0 4px #b38b4566;background:#efe9dc}
+.doc .th img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:top;filter:sepia(.25)}
+.doc h3{font-size:20px;margin:0 0 2px}
+.doc .meta{font-size:14px;color:var(--mute);margin:0 0 6px}
+.doc .men{font-size:14px;margin:0 0 6px}
+.doc .men b{color:var(--sage);font-weight:600}
+.doc .nota{display:inline-block;font-size:13px;font-style:italic;color:var(--verm);border:1px solid currentColor;border-radius:20px;padding:0 9px;margin:0 4px 6px 0}
+.doc .acc{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.doc .acc a{color:var(--verm)}
+.doc .snip{font-size:14px;line-height:1.5;color:var(--ink);background:#b38b4514;border-left:2px solid var(--gold);padding:6px 9px;margin:4px 0 8px}
+.doc .snip mark{background:#b38b4555;color:inherit;padding:0 1px}
+.hm-fuente{background:var(--pale)}
+.hm-fuente .wrap{max-width:860px;font-size:15px;color:var(--mute)}
+.hm-fuente h2{font-size:24px;color:var(--ink);margin:0 0 .4em}
+@media(max-width:700px){.hm-ctrl{position:static}.hm-ctrl .voy{margin-left:0}}
+@media print{.hm-ctrl{display:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido"><span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span></a>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="../">Miguel Herranz</a>
+    <nav aria-label="Principal">
+      <a href="../#sobre-mi"><span lang="es">Sobre mí</span><span lang="en">About</span></a>
+      <a href="../#investigacion"><span lang="es">Investigación</span><span lang="en">Research</span></a>
+      <a href="../#en-curso"><span lang="es">En curso</span><span lang="en">Current work</span></a>
+      <a href="../#publicaciones"><span lang="es">Publicaciones</span><span lang="en">Publications</span></a>
+      <a href="../#docencia"><span lang="es">Docencia</span><span lang="en">Teaching</span></a>
+      <a href="../blog/">Blog</a>
+      <a href="./" aria-current="page"><span lang="es">Hemeroteca</span><span lang="en">Newspaper archive</span></a>
+      <a href="../#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button id="btn-es" data-set="es" aria-pressed="true">ES</button>
+      <button id="btn-en" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido" tabindex="-1">
+<section class="band ahead">
+  <div class="wrap hm-intro">
+    <div class="orn" aria-hidden="true" style="color:var(--gold)">❦ ❦ ❦</div>
+    <h1><span lang="es">Hemeroteca</span><span lang="en">Newspaper archive</span></h1>
+    <p><span lang="es">Prensa española que he ido reuniendo en mi investigación, procedente de la Hemeroteca Digital de la Biblioteca Nacional de España. Está organizada por temas y se puede buscar en el texto completo de cada periódico.</span><span lang="en">Spanish newspapers I have gathered in my research, from the Digital Newspaper Library of the Biblioteca Nacional de España. They are organized by topic and searchable in the full text of each issue. Documents are in Spanish.</span></p>
+    <p class="stats" id="stats"></p>
+  </div>
+</section>
+
+<section class="band hm-tema" id="tema"></section>
+
+<div class="hm-ctrl" role="search">
+  <div class="wrap">
+    <label><span><span lang="es">Buscar en el texto</span><span lang="en">Search the full text</span></span>
+      <input type="search" id="q" placeholder="jesuitas, Electra, Pérez Galdós…" autocomplete="off"></label>
+    <label><span><span lang="es">Tema</span><span lang="en">Topic</span></span><select id="f-tema"></select></label>
+    <label><span><span lang="es">Periódico</span><span lang="en">Newspaper</span></span><select id="f-cab"></select></label>
+    <label><span><span lang="es">Ciudad</span><span lang="en">City</span></span><select id="f-ciu"></select></label>
+    <label class="chk"><input type="checkbox" id="f-men"> <span><span lang="es">Solo los que mencionan el tema</span><span lang="en">Only issues that mention the topic</span></span></label>
+    <a class="voy" id="voyant" href="#" target="_blank" rel="noopener" data-goatcounter-click="hemeroteca-voyant"><span lang="es">Analizar en Voyant Tools</span><span lang="en">Analyze in Voyant Tools</span> ↗</a>
+  </div>
+</div>
+
+<section class="hm-res" aria-live="polite">
+  <div class="wrap">
+    <p class="count" id="count"></p>
+    <div id="res"></div>
+  </div>
+</section>
+
+<section class="band hm-fuente">
+  <div class="wrap">
+    <h2><span lang="es">Sobre la colección</span><span lang="en">About the collection</span></h2>
+    <p><span lang="es">Los documentos proceden de la <a href="https://hemerotecadigital.bne.es" target="_blank" rel="noopener">Hemeroteca Digital</a> de la Biblioteca Nacional de España y son de dominio público. Si los reutilizas, cita la fuente: Biblioteca Nacional de España, Hemeroteca Digital.</span><span lang="en">The documents come from the <a href="https://hemerotecadigital.bne.es" target="_blank" rel="noopener">Hemeroteca Digital</a> of the Biblioteca Nacional de España and are in the public domain. If you reuse them, please cite the source: Biblioteca Nacional de España, Hemeroteca Digital.</span></p>
+    <p><span lang="es">El texto es el reconocimiento óptico de caracteres (OCR) de la propia BNE, así que contiene errores: una búsqueda puede no encontrar una palabra mal reconocida. Cuando un número no está completo, se indica qué páginas incluye. El botón «Analizar en Voyant Tools» envía los textos de los documentos que se muestran a <a href="https://voyant-tools.org" target="_blank" rel="noopener">Voyant Tools</a>, una herramienta libre de análisis textual.</span><span lang="en">The text is the BNE’s own optical character recognition (OCR), so it contains errors: a search may miss a word that was misread. When an issue is incomplete, the pages it includes are shown. The “Analyze in Voyant Tools” button sends the texts of the documents on screen to <a href="https://voyant-tools.org" target="_blank" rel="noopener">Voyant Tools</a>, a free text-analysis environment.</span></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Miguel Herranz</span>
+    <span class="flinks"><a href="../privacidad/"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a> · <a href="#" data-cookies><span lang="es">Preferencias de cookies</span><span lang="en">Cookie preferences</span></a></span>
+    <span aria-hidden="true">❦</span>
+  </div>
+</footer>
+
+<script>
+(async () => {
+  // Presentación de cada tema. Para añadir uno, crea una entrada con su nombre exacto (el de la carpeta).
+  const TEMAS = {
+    'Electra': {
+      es: '<h2><em>Electra</em> (1901)</h2><p>El 30 de enero de 1901 se estrenó en el Teatro Español de Madrid <em>Electra</em>, de Benito Pérez Galdós. La obra, leída como un alegato contra la influencia del clero, provocó una de las mayores conmociones de la vida pública española del cambio de siglo: aclamaciones al autor, algaradas en las calles y una intensa polémica en la prensa.</p><p>Aquí se reúnen las crónicas, críticas y noticias que los periódicos de Madrid y Barcelona publicaron en los días siguientes al estreno.</p>',
+      en: '<h2><em>Electra</em> (1901)</h2><p>On January 30, 1901, Benito Pérez Galdós’s <em>Electra</em> premiered at the Teatro Español in Madrid. Read as an indictment of clerical influence, the play caused one of the greatest public upheavals of turn-of-the-century Spain: ovations for the author, street riots and an intense press controversy.</p><p>This topic gathers the reports, reviews and news published by Madrid and Barcelona newspapers in the days after the premiere.</p>'
+    }
+  };
+  const MES = {es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],
+               en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+  const BASE = 'https://miguelherranz.me/hemeroteca/';
+  const docs = await (await fetch('datos/coleccion.json')).json();
+  const $ = id => document.getElementById(id);
+  const bi = (es, en) => `<span lang="es">${es}</span><span lang="en">${en}</span>`;
+  const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const fecha = (iso, l) => { const [y, m, d] = iso.split('-').map(Number); return l === 'es' ? `${d} de ${MES.es[m-1]} de ${y}` : `${MES.en[m-1]} ${d}, ${y}`; };
+  const pags = a => a.length === 1 ? `p. ${a[0]}` : `pp. ${a.join(', ')}`;
+  const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+
+  const uniq = k => [...new Set(docs.map(d => d[k]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es'));
+  const opts = (el, vals, todos) => { el.innerHTML = `<option value="">${todos}</option>` + vals.map(v => `<option>${v}</option>`).join(''); };
+  opts($('f-tema'), uniq('tema'), 'Todos / All');
+  opts($('f-cab'), uniq('cabecera'), 'Todos / All');
+  opts($('f-ciu'), uniq('ciudad'), 'Todas / All');
+  const temas = uniq('tema');
+  if (temas.length === 1) $('f-tema').value = temas[0];
+
+  const cabs = uniq('cabecera').length, fs = docs.map(d => d.fecha).sort();
+  $('stats').innerHTML = `<span><b>${docs.length}</b>${bi('documentos', 'documents')}</span><span><b>${cabs}</b>${bi('cabeceras', 'newspapers')}</span><span><b>${temas.length}</b>${bi(temas.length === 1 ? 'tema' : 'temas', temas.length === 1 ? 'topic' : 'topics')}</span><span><b>${fs[0].slice(0,4)}–${fs.at(-1).slice(0,4)}</b></span>`;
+
+  let indice = null;
+  const cargarIndice = async () => {
+    if (!indice) { $('count').textContent = 'Cargando el texto completo… / Loading full text…';
+      const raw = await (await fetch('datos/busqueda.json')).json();
+      indice = Object.fromEntries(Object.entries(raw).map(([k, v]) => [k, {t: v, n: norm(v)}])); }
+    return indice;
+  };
+
+  const tarjeta = (d, hit) => {
+    const incompleto = !d.completo ? bi(` · solo ${pags(d.paginas)}`, ` · ${pags(d.paginas)} only`) : bi(` · ${d.paginas.length} págs.`, ` · ${d.paginas.length} pp.`);
+    const men = d.menciones.length ? `<p class="men">${bi('Menciona el tema en', 'Mentions the topic on')} <b>${pags(d.menciones)}</b></p>` : `<p class="men">${bi('Sin menciones detectadas en el OCR', 'No mentions detected in the OCR')}</p>`;
+    const notas = d.notas.map(n => `<span class="nota">${n}</span>`).join('');
+    const pg = d.paginas.indexOf(d.miniatura_pagina) + 1;
+    return `<article class="doc">
+      <a class="th" href="${d.pdf}#page=${pg}" target="_blank" rel="noopener" data-goatcounter-click="hemeroteca-pdf-${d.id}"><img src="${d.miniatura}" alt="${d.cabecera}, ${fecha(d.fecha,'es')}, p. ${d.miniatura_pagina}" loading="lazy" width="118" height="157"></a>
+      <div><h3>${d.cabecera}</h3>
+      <p class="meta">${[d.ciudad, d.numero ? 'n.º ' + d.numero : ''].filter(Boolean).join(' · ')}${incompleto}</p>
+      ${hit || ''}${men}${notas}
+      <p class="acc"><a href="${d.pdf}" target="_blank" rel="noopener" data-goatcounter-click="hemeroteca-pdf-${d.id}">PDF</a><a href="${d.texto}" target="_blank" rel="noopener">${bi('Texto (OCR)', 'Text (OCR)')}</a></p></div>
+    </article>`;
+  };
+
+  let t;
+  const pintar = async () => {
+    const q = norm($('q').value.trim());
+    let lista = docs.filter(d => (!$('f-tema').value || d.tema === $('f-tema').value)
+      && (!$('f-cab').value || d.cabecera === $('f-cab').value)
+      && (!$('f-ciu').value || d.ciudad === $('f-ciu').value)
+      && (!$('f-men').checked || d.menciones.length));
+    const hits = {};
+    if (q.length >= 3) {
+      const ix = await cargarIndice();
+      lista = lista.filter(d => {
+        const e = ix[d.id]; if (!e) return false;
+        let i = e.n.indexOf(q), n = 0, first = i;
+        while (i !== -1) { n++; i = e.n.indexOf(q, i + q.length); }
+        if (!n) return false;
+        const a = Math.max(0, first - 90), b = Math.min(e.t.length, first + q.length + 90);
+        const pre = e.t.slice(0, first), pag = (pre.match(/\[p\. (\d+)\]/g) || []).pop();
+        hits[d.id] = `<p class="snip">${pag ? '<b>' + pag.slice(1, -1) + '</b> · ' : ''}…${esc(e.t.slice(a, first))}<mark>${esc(e.t.slice(first, first + q.length))}</mark>${esc(e.t.slice(first + q.length, b))}… <i>(${n} ${n === 1 ? 'coincidencia / match' : 'coincidencias / matches'})</i></p>`;
+        return true;
+      });
+    }
+    $('count').innerHTML = bi(`${lista.length} ${lista.length === 1 ? 'documento' : 'documentos'}`, `${lista.length} ${lista.length === 1 ? 'document' : 'documents'}`);
+    const dias = {};
+    lista.forEach(d => (dias[d.fecha] ||= []).push(d));
+    $('res').innerHTML = Object.entries(dias).map(([f, ds]) =>
+      `<h2 class="hm-day">${bi(fecha(f, 'es'), fecha(f, 'en'))}<small>${ds.length}</small></h2><div class="hm-grid">${ds.map(d => tarjeta(d, hits[d.id])).join('')}</div>`).join('');
+    const tema = $('f-tema').value;
+    $('tema').hidden = !TEMAS[tema];
+    if (TEMAS[tema]) $('tema').innerHTML = `<div class="wrap"><div lang="es">${TEMAS[tema].es}</div><div lang="en">${TEMAS[tema].en}</div></div>`;
+    $('voyant').href = 'https://voyant-tools.org/?' + lista.slice(0, 80).map(d => 'input=' + encodeURIComponent(BASE + d.texto)).join('&');
+  };
+  ['f-tema', 'f-cab', 'f-ciu', 'f-men'].forEach(id => $(id).addEventListener('change', pintar));
+  $('q').addEventListener('input', () => { clearTimeout(t); t = setTimeout(pintar, 300); });
+  pintar();
+})();
+</script>
+<script src="../js/idioma.js"></script>
+<script src="../js/cookies.js"></script>
+<script data-goatcounter="https://miguelherranz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
