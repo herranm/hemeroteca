@@ -57,6 +57,7 @@
 .hm-case button:hover,.hm-case button[aria-pressed=true]{background:#4a645214}
 .hm-case button[aria-pressed=true]{font-weight:600;text-decoration:none}
 .hm-case button:focus-visible{outline:2px solid var(--gold)}
+.hm-case .desc{margin:0 0 12px;font-size:14px;color:var(--mute);line-height:1.5}
 .hm-case .prox{padding:4px 8px 0}
 .hm-case .prox .tag{display:inline-block;font:italic 13px/1 "Source Serif 4",serif;color:var(--verm);border:1px solid currentColor;border-radius:12px;padding:4px 10px;margin-bottom:8px}
 .hm-case .prox h4{font:500 16px/1.35 "Source Serif 4",serif;margin:0 0 4px;color:var(--ink)}
@@ -241,6 +242,15 @@
                 II: ['El estreno con el que Galdós quiso sacar a España del convento.', 'The premiere with which Galdós sought to take Spain out of the convent.'],
                 III: ['Larra: dos tumbas, un panteón y una lápida.', 'Larra: two tombs, a pantheon and a plaque.'],
                 IV: ['La novela en el banquillo.', 'The novel in the dock.']};
+  // Descripción breve de cada caso, bajo el lema.
+  const DESC = {
+    I: ['En 1891, Mariano de Cavia inventó el incendio del Museo del Prado para denunciar su abandono. La prensa conservadora y la progresista convirtieron el bulo en un debate sobre el patrimonio, la memoria imperial y la modernidad de la nación.',
+        'In 1891, Mariano de Cavia invented a fire at the Prado Museum to expose its neglect. The conservative and progressive press turned the hoax into a debate on heritage, imperial memory and the nation’s modernity.'],
+    II: ['El estreno de <em>Electra</em> en 1901 desató aclamaciones, algaradas y una guerra de titulares. Cada periódico situó la obra en sus páginas según su ideología, entre el progreso europeo y la tradición católica.',
+         'The 1901 premiere of <em>Electra</em> sparked ovations, riots and a war of headlines. Each newspaper placed the play on its pages according to its ideology, between European progress and Catholic tradition.'],
+    III: ['Del cementerio de Fuencarral al Panteón de Hombres Ilustres: los sucesivos entierros de Larra, del silencio de 1837 a la lápida del centenario, muestran cuánto tardó la nación en reconocer a uno de sus mitos.',
+          'From the Fuencarral cemetery to the Pantheon of Illustrious Men: Larra’s successive burials, from the silence of 1837 to the centenary plaque, show how long it took the nation to recognize one of its myths.']
+  };
   const TEMAS = {
     'Incendio en el Museo de Pinturas': {
       es: '<h2>El incendio del Museo de Pinturas (1891)</h2><p>La noche del 25 de noviembre de 1891, Mariano de Cavia publicó en la segunda página de <em>El Liberal</em> la crónica de un incendio que estaba devorando el Museo del Prado. Era falso: un fuego imaginado para denunciar el abandono del edificio —viviendas de empleados, braseros, cocinas y techumbres de madera seca— y espolear a Aureliano Linares Rivas, recién nombrado ministro de Fomento.</p><p>Aquí se reúnen la crónica, las reacciones de la prensa conservadora y progresista en los días siguientes y los ecos que el episodio siguió teniendo en el siglo XX.</p>',
@@ -296,7 +306,7 @@
   const temas = temasOrd;
   $('f-tema').value = temas[0];
   const nTema = t => docs.filter(d => d.tema === t).length;
-  $('casos').innerHTML = CASOS.map(c => `<article class="hm-case"><div class="num">${c.n}.</div><h3>${bi(c.es, c.en)}</h3><p class="lema">${bi(...LEMA[c.n])}</p><ul>${c.temas.filter(t => nTema(t[0])).map(t => `<li><button type="button" data-tema="${t[0]}">${bi(t[1], t[2])} <small>${nTema(t[0])}</small></button></li>`).join('')}</ul>${(c.prox || []).map(t => `<div class="prox"><span class="tag">${bi('En preparación', 'In preparation')}</span><h4>${bi(t[0], t[1])}</h4><p>${bi(t[2], t[3])}</p></div>`).join('')}</article>`).join('');
+  $('casos').innerHTML = CASOS.map(c => `<article class="hm-case"><div class="num">${c.n}.</div><h3>${bi(c.es, c.en)}</h3><p class="lema">${bi(...LEMA[c.n])}</p>${DESC[c.n] ? `<p class="desc">${bi(...DESC[c.n])}</p>` : ''}<ul>${c.temas.filter(t => nTema(t[0])).map(t => `<li><button type="button" data-tema="${t[0]}">${bi(t[1], t[2])} <small>${nTema(t[0])}</small></button></li>`).join('')}</ul>${(c.prox || []).map(t => `<div class="prox"><span class="tag">${bi('En preparación', 'In preparation')}</span><h4>${bi(t[0], t[1])}</h4><p>${bi(t[2], t[3])}</p></div>`).join('')}</article>`).join('');
   $('casos').addEventListener('click', e => { const b = e.target.closest('button[data-tema]'); if (!b) return;
     $('f-tema').value = b.dataset.tema; dia = ''; pintar().then(() => $('tema-wrap').scrollIntoView({behavior: 'smooth'})); });
 
