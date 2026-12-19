@@ -24,3 +24,13 @@ python3 herramientas/construir.py "/ruta/a/la/carpeta" "Nombre del tema" --clave
 el objeto `TEMAS` de `index.html`. Si el nombre de un archivo no corresponde a su cabecera real, se corrige
 en `CORRECCIONES`, y las cabeceras nuevas se añaden en `CABECERAS` (ambos en `herramientas/construir.py`).
 Necesita `poppler-utils` (pdfinfo, pdftotext, pdftoppm, pdfunite) y Pillow.
+
+## Cita y licencia
+
+Herranz, Miguel. *Columnas de la nación: hemeroteca digital de la prensa española del largo siglo XIX*. 2026.
+<https://miguelherranz.me/hemeroteca/>
+
+Los documentos de prensa son de dominio público (Biblioteca Nacional de España, Hemeroteca Digital).
+Los metadatos, los textos de presentación y el código se publican con licencia
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).
+Cada versión publicada en GitHub se archiva en Zenodo con un DOI (`.zenodo.json`, `CITATION.cff`).

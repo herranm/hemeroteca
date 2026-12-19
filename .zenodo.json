@@ -1,0 +1,38 @@
+{
+  "upload_type": "dataset",
+  "title": "Columnas de la nación: hemeroteca digital de la prensa española del largo siglo XIX",
+  "creators": [
+    {
+      "name": "Herranz, Miguel",
+      "affiliation": "Auburn University",
+      "orcid": "0000-0001-5705-2520"
+    }
+  ],
+  "description": "<p><em>Columnas de la nación</em> es un proyecto de humanidades digitales sobre la prensa española del largo siglo XIX. Reúne 256 documentos de 68 cabeceras (1837-1937), procedentes de la Hemeroteca Digital de la Biblioteca Nacional de España, en torno a edificios convertidos en noticia: el museo (el falso incendio del Museo del Prado, 1891), el convento (el estreno de <em>Electra</em>, de Benito Pérez Galdós, 1901) y la tumba (los entierros, traslados y centenario de Mariano José de Larra, 1837-1909).</p><p>Incluye los documentos en PDF, el texto OCR página a página, miniaturas, metadatos descriptivos (CSV y JSON), un índice de búsqueda en texto completo y el código que construye la colección. Consulta en línea: <a href=\"https://miguelherranz.me/hemeroteca/\">https://miguelherranz.me/hemeroteca/</a>.</p><p><em>Columnas de la nación</em> is a digital humanities project on the Spanish press of the long nineteenth century: 256 documents from 68 newspapers (1837-1937), drawn from the Biblioteca Nacional de España, with full-text OCR, metadata and the code that builds the collection.</p>",
+  "keywords": [
+    "humanidades digitales",
+    "digital humanities",
+    "prensa española",
+    "Spanish press",
+    "siglo XIX",
+    "nineteenth century",
+    "nación",
+    "Larra",
+    "Galdós",
+    "Electra",
+    "Museo del Prado",
+    "Hemeroteca Digital",
+    "Biblioteca Nacional de España"
+  ],
+  "language": "spa",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://miguelherranz.me/hemeroteca/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Los documentos de prensa son de dominio público y proceden de la Hemeroteca Digital de la Biblioteca Nacional de España. Los metadatos, los textos de presentación y el código se publican con licencia CC BY 4.0."
+}
