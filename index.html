@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hemeroteca · Miguel Herranz</title>
-<meta name="description" content="Archivo de prensa española del largo siglo XIX procedente de la Hemeroteca Digital de la Biblioteca Nacional de España, organizado por temas y con búsqueda en el texto completo.">
+<title>Hemeroteca digital · Miguel Herranz</title>
+<meta name="description" content="Proyecto de humanidades digitales: archivo de prensa española del largo siglo XIX procedente de la Hemeroteca Digital de la Biblioteca Nacional de España, organizado por temas y con búsqueda en el texto completo.">
 <link rel="canonical" href="https://miguelherranz.me/hemeroteca/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#2b221c">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Miguel Herranz">
-<meta property="og:title" content="Hemeroteca · Miguel Herranz">
+<meta property="og:title" content="Hemeroteca digital · Miguel Herranz">
 <meta property="og:description" content="Prensa española del largo siglo XIX, organizada por temas y con búsqueda en el texto completo.">
 <meta property="og:url" content="https://miguelherranz.me/hemeroteca/">
 <meta property="og:image" content="https://miguelherranz.me/img/og/inicio.jpg">
@@ -23,6 +23,27 @@
 .hm-intro{max-width:860px}
 .hm-intro .stats{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:1.2em;color:var(--gold);font:italic 15px/1.4 "Source Serif 4",serif}
 .hm-intro .stats b{font:500 26px/1 var(--head);color:#fff;font-style:normal;margin-right:6px}
+.hm-kicker{font-style:italic;color:var(--gold)!important;font-size:19px;margin:-.2em 0 .9em!important}
+.hm-proj h2{font-size:clamp(28px,3.4vw,38px);margin:0 0 .8em}
+.hm-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px}
+.hm-steps article{border-top:2px solid var(--sage);padding-top:16px}
+.hm-steps .num{font:italic 20px var(--head);color:var(--verm)}
+.hm-steps h3{font-size:22px;margin:2px 0 6px}
+.hm-steps p{margin:0;color:var(--mute)}
+.hm-cov-h{font-size:22px;margin:1.6em 0 2px}
+.hm-cov-n{font-size:14px;color:var(--mute);font-style:italic}
+.hm-cov{display:grid;gap:5px;margin-top:10px}
+.hm-cov button{all:unset;cursor:pointer;display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;font-size:14px;padding:3px 4px;border-radius:4px}
+.hm-cov button:hover,.hm-cov button[aria-pressed=true]{background:#4a645214}
+.hm-cov button:focus-visible{outline:2px solid var(--gold)}
+.hm-cov .bar{display:flex;align-items:center;gap:8px}
+.hm-cov .bar i{display:block;height:14px;background:var(--sage);border-radius:0 4px 4px 0;min-width:3px}
+.hm-cov .bar b{font-weight:500;color:var(--ink)}
+.hm-fuente .hm-dl{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 1em}
+.hm-fuente .hm-dl a{border:1px solid var(--verm);color:var(--verm);padding:6px 14px;border-radius:4px;text-decoration:none;font-size:15px}
+.hm-fuente .hm-dl a:hover{background:var(--verm);color:#fff}
+.hm-cite{color:var(--ink)!important;border-left:2px solid var(--gold);padding-left:12px}
+@media(max-width:600px){.hm-cov button{grid-template-columns:110px 1fr}}
 .hm-tema{background:var(--pale)}
 .hm-tema .wrap{max-width:860px}
 .hm-tema h2{font-size:clamp(28px,3.4vw,38px);margin:0 0 .3em}
@@ -87,13 +108,41 @@
 <section class="band ahead">
   <div class="wrap hm-intro">
     <div class="orn" aria-hidden="true" style="color:var(--gold)">❦ ❦ ❦</div>
-    <h1><span lang="es">Hemeroteca</span><span lang="en">Newspaper archive</span></h1>
-    <p><span lang="es">Prensa española que he ido reuniendo en mi investigación, procedente de la Hemeroteca Digital de la Biblioteca Nacional de España. Está organizada por temas y se puede buscar en el texto completo de cada periódico.</span><span lang="en">Spanish newspapers I have gathered in my research, from the Digital Newspaper Library of the Biblioteca Nacional de España. They are organized by topic and searchable in the full text of each issue. Documents are in Spanish.</span></p>
+    <h1><span lang="es">Hemeroteca digital</span><span lang="en">Digital newspaper archive</span></h1>
+    <p class="hm-kicker"><span lang="es">Un proyecto de humanidades digitales sobre la prensa española del largo siglo XIX</span><span lang="en">A digital humanities project on the Spanish press of the long nineteenth century</span></p>
+    <p><span lang="es">Mi investigación empieza casi siempre en el archivo. Esta hemeroteca reúne los periódicos que he ido recopilando en la Hemeroteca Digital de la Biblioteca Nacional de España, descritos uno a uno, ordenados por temas y convertidos en un corpus que se puede buscar, leer a distancia y descargar.</span><span lang="en">My research almost always starts in the archive. This collection gathers the newspapers I have compiled from the Digital Newspaper Library of the Biblioteca Nacional de España, described one by one, organized by topic and turned into a corpus that can be searched, read at a distance and downloaded. Documents are in Spanish.</span></p>
     <p class="stats" id="stats"></p>
   </div>
 </section>
 
-<section class="band hm-tema" id="tema"></section>
+<section class="band hm-proj" aria-labelledby="proj-h">
+  <div class="wrap">
+    <h2 id="proj-h"><span lang="es">El proyecto</span><span lang="en">The project</span></h2>
+    <div class="hm-steps">
+      <article><div class="num">i.</div><h3><span lang="es">Archivo</span><span lang="en">Archive</span></h3>
+        <p lang="es">Selección de números y páginas en la Hemeroteca Digital de la BNE, con su cabecera, ciudad, fecha, número y las páginas que interesan a la investigación.</p>
+        <p lang="en">Issues and pages selected from the BNE’s Hemeroteca Digital and described by masthead, city, date, issue number and the pages relevant to the research.</p></article>
+      <article><div class="num">ii.</div><h3><span lang="es">Corpus</span><span lang="en">Corpus</span></h3>
+        <p lang="es">El texto reconocido (OCR) de cada página se limpia, se normaliza y se indexa para buscar en todos los periódicos a la vez y localizar las páginas que tratan cada tema.</p>
+        <p lang="en">The recognized text (OCR) of every page is cleaned, normalized and indexed, so that all newspapers can be searched at once and the pages on each topic located.</p></article>
+      <article><div class="num">iii.</div><h3><span lang="es">Lectura distante</span><span lang="en">Distant reading</span></h3>
+        <p lang="es">La cobertura día a día y el envío de cualquier selección a Voyant Tools permiten estudiar frecuencias, contextos y vocabulario de la prensa como conjunto.</p>
+        <p lang="en">Day-by-day coverage and the option to send any selection to Voyant Tools make it possible to study frequencies, contexts and vocabulary across the press as a whole.</p></article>
+      <article><div class="num">iv.</div><h3><span lang="es">Datos abiertos</span><span lang="en">Open data</span></h3>
+        <p lang="es">Los metadatos, los textos y el código que construye la colección están disponibles para que otros investigadores puedan reutilizarlos.</p>
+        <p lang="en">The metadata, the texts and the code that builds the collection are available for other researchers to reuse.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band hm-tema" id="tema-wrap">
+  <div class="wrap">
+    <div id="tema"></div>
+    <h3 class="hm-cov-h"><span lang="es">Documentos por día</span><span lang="en">Documents per day</span></h3>
+    <p class="hm-cov-n"><span lang="es">Pulsa un día para ver solo sus periódicos.</span><span lang="en">Click a day to show only its newspapers.</span></p>
+    <div class="hm-cov" id="cov"></div>
+  </div>
+</section>
 
 <div class="hm-ctrl" role="search">
   <div class="wrap">
@@ -114,11 +163,13 @@
   </div>
 </section>
 
-<section class="band hm-fuente">
+<section class="band hm-fuente" id="datos">
   <div class="wrap">
-    <h2><span lang="es">Sobre la colección</span><span lang="en">About the collection</span></h2>
-    <p><span lang="es">Los documentos proceden de la <a href="https://hemerotecadigital.bne.es" target="_blank" rel="noopener">Hemeroteca Digital</a> de la Biblioteca Nacional de España y son de dominio público. Si los reutilizas, cita la fuente: Biblioteca Nacional de España, Hemeroteca Digital.</span><span lang="en">The documents come from the <a href="https://hemerotecadigital.bne.es" target="_blank" rel="noopener">Hemeroteca Digital</a> of the Biblioteca Nacional de España and are in the public domain. If you reuse them, please cite the source: Biblioteca Nacional de España, Hemeroteca Digital.</span></p>
-    <p><span lang="es">El texto es el reconocimiento óptico de caracteres (OCR) de la propia BNE, así que contiene errores: una búsqueda puede no encontrar una palabra mal reconocida. Cuando un número no está completo, se indica qué páginas incluye. El botón «Analizar en Voyant Tools» envía los textos de los documentos que se muestran a <a href="https://voyant-tools.org" target="_blank" rel="noopener">Voyant Tools</a>, una herramienta libre de análisis textual.</span><span lang="en">The text is the BNE’s own optical character recognition (OCR), so it contains errors: a search may miss a word that was misread. When an issue is incomplete, the pages it includes are shown. The “Analyze in Voyant Tools” button sends the texts of the documents on screen to <a href="https://voyant-tools.org" target="_blank" rel="noopener">Voyant Tools</a>, a free text-analysis environment.</span></p>
+    <h2><span lang="es">Datos abiertos y cita</span><span lang="en">Open data and citation</span></h2>
+    <p class="hm-dl"><a href="datos/coleccion.csv" download>CSV</a><a href="datos/coleccion.json" download>JSON</a><a href="https://github.com/herranm/hemeroteca" target="_blank" rel="noopener"><span lang="es">Código en GitHub</span><span lang="en">Code on GitHub</span></a></p>
+    <p><span lang="es">Los metadatos de la colección (un registro por periódico y fecha) se pueden descargar en CSV y JSON, y el texto de cada documento desde su ficha. El código que construye la colección a partir de los PDF está en GitHub. Metadatos y código se publican con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>.</span><span lang="en">The collection’s metadata (one record per newspaper and date) can be downloaded as CSV and JSON, and the text of each document from its record. The code that builds the collection from the PDFs is on GitHub. Metadata and code are released under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> license.</span></p>
+    <p class="hm-cite"><span lang="es">Cómo citar:</span><span lang="en">How to cite:</span> Herranz, Miguel. <em>Hemeroteca digital: prensa española del largo siglo XIX</em>. 2026. https://miguelherranz.me/hemeroteca/</p>
+    <p><span lang="es">Los documentos proceden de la <a href="https://hemerotecadigital.bne.es" target="_blank" rel="noopener">Hemeroteca Digital</a> de la Biblioteca Nacional de España y son de dominio público; si los reutilizas, cita también la fuente. El texto es el OCR de la propia BNE y contiene errores, así que una búsqueda puede no encontrar una palabra mal reconocida.</span><span lang="en">The documents come from the <a href="https://hemerotecadigital.bne.es" target="_blank" rel="noopener">Hemeroteca Digital</a> of the Biblioteca Nacional de España and are in the public domain; if you reuse them, please cite that source too. The text is the BNE’s own OCR and contains errors, so a search may miss a misread word.</span></p>
   </div>
 </section>
 </main>
@@ -184,13 +235,16 @@
     </article>`;
   };
 
-  let t;
+  let t, dia = '';
+  $('cov').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+    dia = dia === b.dataset.dia ? '' : b.dataset.dia; pintar().then(() => document.querySelector('.hm-ctrl').scrollIntoView({behavior: 'smooth'})); });
   const pintar = async () => {
     const q = norm($('q').value.trim());
     let lista = docs.filter(d => (!$('f-tema').value || d.tema === $('f-tema').value)
       && (!$('f-cab').value || d.cabecera === $('f-cab').value)
       && (!$('f-ciu').value || d.ciudad === $('f-ciu').value)
-      && (!$('f-men').checked || d.menciones.length));
+      && (!$('f-men').checked || d.menciones.length)
+      && (!dia || d.fecha === dia));
     const hits = {};
     if (q.length >= 3) {
       const ix = await cargarIndice();
@@ -205,14 +259,21 @@
         return true;
       });
     }
-    $('count').innerHTML = bi(`${lista.length} ${lista.length === 1 ? 'documento' : 'documentos'}`, `${lista.length} ${lista.length === 1 ? 'document' : 'documents'}`);
+    $('count').innerHTML = bi(`${lista.length} ${lista.length === 1 ? 'documento' : 'documentos'}`, `${lista.length} ${lista.length === 1 ? 'document' : 'documents'}`)
+      + (dia ? ` · ${bi(fecha(dia,'es'), fecha(dia,'en'))} <a href="#" id="quitar-dia">${bi('ver todos los días', 'show all days')}</a>` : '');
+    if (dia) $('quitar-dia').onclick = e => { e.preventDefault(); dia = ''; pintar(); };
     const dias = {};
     lista.forEach(d => (dias[d.fecha] ||= []).push(d));
     $('res').innerHTML = Object.entries(dias).map(([f, ds]) =>
       `<h2 class="hm-day">${bi(fecha(f, 'es'), fecha(f, 'en'))}<small>${ds.length}</small></h2><div class="hm-grid">${ds.map(d => tarjeta(d, hits[d.id])).join('')}</div>`).join('');
     const tema = $('f-tema').value;
-    $('tema').hidden = !TEMAS[tema];
-    if (TEMAS[tema]) $('tema').innerHTML = `<div class="wrap"><div lang="es">${TEMAS[tema].es}</div><div lang="en">${TEMAS[tema].en}</div></div>`;
+    $('tema').innerHTML = TEMAS[tema] ? `<div lang="es">${TEMAS[tema].es}</div><div lang="en">${TEMAS[tema].en}</div>` : '';
+    // Cobertura: documentos por día del tema elegido (sin filtrar por día ni por búsqueda)
+    const base = docs.filter(d => !tema || d.tema === tema), cnt = {};
+    base.forEach(d => cnt[d.fecha] = (cnt[d.fecha] || 0) + 1);
+    const max = Math.max(...Object.values(cnt));
+    $('cov').innerHTML = Object.entries(cnt).sort().map(([f, n]) => `<button type="button" data-dia="${f}" aria-pressed="${dia === f}" title="${fecha(f,'es')}: ${n}">
+      <span>${bi(fecha(f,'es'), fecha(f,'en'))}</span><span class="bar"><i style="width:${n / max * 100}%"></i><b>${n}</b></span></button>`).join('');
     $('voyant').href = 'https://voyant-tools.org/?' + lista.slice(0, 80).map(d => 'input=' + encodeURIComponent(BASE + d.texto)).join('&');
   };
   ['f-tema', 'f-cab', 'f-ciu', 'f-men'].forEach(id => $(id).addEventListener('change', pintar));

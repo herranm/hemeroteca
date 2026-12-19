@@ -178,6 +178,17 @@ def main():
             pdf=f"documentos/{id_}.pdf", texto=f"textos/{id_}.txt", miniatura=f"miniaturas/{id_}.webp"))
     todos = sorted(previos + nuevos, key=lambda d: (d['fecha'], d['cabecera']))
     json.dump(todos, open(ruta_json, 'w'), ensure_ascii=False, indent=1)
+    # Metadatos en CSV, para descargarlos y reutilizarlos.
+    import csv
+    with open(os.path.join(S, 'datos', 'coleccion.csv'), 'w', newline='') as fh:
+        w = csv.writer(fh)
+        w.writerow(['id', 'tema', 'cabecera', 'ciudad', 'fecha', 'numero', 'paginas', 'completo', 'paginas_destacadas',
+                    'paginas_con_menciones', 'notas', 'pdf', 'texto'])
+        for d in todos:
+            w.writerow([d['id'], d['tema'], d['cabecera'], d['ciudad'], d['fecha'], d['numero'],
+                        ' '.join(map(str, d['paginas'])), 'sí' if d['completo'] else 'no', ' '.join(map(str, d['destacadas'])),
+                        ' '.join(map(str, d['menciones'])), ' · '.join(d['notas']),
+                        'https://miguelherranz.me/hemeroteca/' + d['pdf'], 'https://miguelherranz.me/hemeroteca/' + d['texto']])
     # Índice para la búsqueda en el texto completo (texto normalizado, sin tildes y en minúscula).
     indice = {}
     for d in todos:
