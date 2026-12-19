@@ -1,5 +1,7 @@
 # Hemeroteca · Miguel Herranz
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25431355.svg)](https://doi.org/10.5281/zenodo.25431355)
+
 Archivo de prensa española del largo siglo XIX, servido en <https://miguelherranz.me/hemeroteca/>.
 Los documentos proceden de la Hemeroteca Digital de la Biblioteca Nacional de España (dominio público).
 
@@ -27,8 +29,8 @@ Necesita `poppler-utils` (pdfinfo, pdftotext, pdftoppm, pdfunite) y Pillow.
 
 ## Cita y licencia
 
-Herranz, Miguel. *Columnas de la nación: hemeroteca digital de la prensa española del largo siglo XIX*. 2026.
-<https://miguelherranz.me/hemeroteca/>
+Herranz, Miguel. *Columnas de la nación: hemeroteca digital de la prensa española del largo siglo XIX*. Versión 1.0, Zenodo, 2026.
+<https://doi.org/10.5281/zenodo.25431355>
 
 Los documentos de prensa son de dominio público (Biblioteca Nacional de España, Hemeroteca Digital).
 Los metadatos, los textos de presentación y el código se publican con licencia
